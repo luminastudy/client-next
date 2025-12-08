@@ -1,0 +1,1498 @@
+{
+  "appName": "Lumina",
+  "auth": {
+    "loginToSetDegree": "התחבר כדי להגדיר כתואר שלי",
+    "loginToEnroll": "התחבר כדי להירשם",
+    "loginToComplete": "התחבר כדי לסמן כהושלם",
+    "loginRequired": "נדרשת התחברות",
+    "loginRequiredMessage": "כדי לגשת לדף זה, עליך להיות מחובר. אנא התחבר לחשבון שלך או צור חשבון חדש כדי להמשיך."
+  },
+  "home": "בית",
+  "universities": "מוסדות לימוד",
+  "faculties": "פקולטות",
+  "courses": "קורסים",
+  "coursesDescription": "גלה וחקור קורסים זמינים כדי לשפר את מסלול הלמידה שלך.",
+  "failedToLoadCourses": "טעינת הקורסים נכשלה. אנא נסה שוב.",
+  "noCoursesDescription": "אין קורסים זמינים כרגע. בדוק שוב מאוחר יותר או חקור תוכן אחר.",
+  "noCoursesFound": "לא נמצאו קורסים עבור \"{{searchTerm}}\"",
+  "coursesFound": "מציג {{count}} מתוך {{total}} קורסים",
+  "comingSoon": "בקרוב",
+  "course": "קורס",
+  "textAnswer": {
+    "required": "אנא הזן תשובה לפני שליחה.",
+    "placeholder": "הקלד את התשובה שלך כאן..."
+  },
+  "numberAnswer": {
+    "placeholder": "הזן מספר"
+  },
+  "unitAnswer": {
+    "placeholder": "הזן ערך עם יחידה"
+  },
+  "claudeTextAnswer": {
+    "title": "עבוד עם Claude על השאלה הזו",
+    "description": "עבור שאלה פתוחה זו, תעבוד עם Claude AI כדי לחקור את התשובה. לאחר שתעבוד יחד, פשוט ספר לנו אם הצלחת לענות נכון.",
+    "instruction": "לחץ על הכפתור \"AI, אנא למד אותי\" למטה כדי להתחיל",
+    "question": "לאחר העבודה עם Claude, האם הגישה שלך הייתה נכונה?",
+    "correct": "✓ כן, ענתי נכון",
+    "incorrect": "✗ לא, הייתי צריך עזרה",
+    "correctFeedback": "כל הכבוד! 🎉",
+    "incorrectFeedback": "אל תדאג, למידה זה תהליך! 📚"
+  },
+  "continue": "המשך",
+  "communityCourses": {
+    "title": "קורסים קהילתיים",
+    "description": "הוסף מאגרי Git מ-GitHub או GitLab כקורסים קהילתיים.",
+    "addRepository": "הוסף מאגר",
+    "gitProvider": "ספק Git",
+    "organization": "ארגון",
+    "organizationPlaceholder": "לדוגמה: facebook, microsoft",
+    "repository": "מאגר",
+    "repositoryPlaceholder": "לדוגמה: react, vscode",
+    "addCourse": "הוסף קורס",
+    "yourCourses": "הקורסים שלך",
+    "noCourses": "אין עדיין קורסים קהילתיים",
+    "addFirstCourse": "הוסף את מאגר ה-Git הראשון שלך כדי להתחיל",
+    "enroll": "הרשם עכשיו",
+    "unenroll": "בטל הרשמה",
+    "remove": "הסר",
+    "goToCoursePage": "עבור לעמוד הקורס",
+    "errors": {
+      "organizationRequired": "שם הארגון נדרש",
+      "repositoryRequired": "שם המאגר נדרש",
+      "addFailed": "הוספת הקורס נכשלה"
+    },
+    "suggested": {
+      "title": "קורסים מומלצים",
+      "description": "התחל עם הקורסים האיכותיים האלו מקהילת לומינה.",
+      "badge": "מומלץ",
+      "addCourse": "הוסף לקורסים שלי",
+      "adding": "מוסיף..."
+    }
+  },
+  "communityCoursePage": {
+    "notFound": "הקורס לא נמצא",
+    "courseNotInList": "קורס קהילתי זה לא נמצא ברשימה שלך.",
+    "addFromListPage": "כדי לצפות בקורס זה ({{platform}}/{{organization}}/{{repository}}), אנא הוסף אותו תחילה מעמוד הקורסים הקהילתיים.",
+    "repositoryNotValid": "לא ניתן לאמת את המאגר.",
+    "repositoryValidationFailed": "המאגר {{platform}}/{{organization}}/{{repository}} לא קיים או שאינו מכיל קובץ lumina.json תקין.",
+    "goToCommunityCourses": "עבור לקורסים קהילתיים",
+    "backToList": "חזרה לקורסים קהילתיים",
+    "organization": "ארגון",
+    "repository": "מאגר",
+    "viewRepository": "צפה במאגר",
+    "pullLatest": "משוך שינויים אחרונים",
+    "forcePull": "כפה משיכה",
+    "pulling": "מושך...",
+    "pullSuccess": "השינויים האחרונים נמשכו בהצלחה מהמאגר",
+    "pullError": "משיכת השינויים האחרונים נכשלה. אנא נסה שוב.",
+    "enroll": "הרשם עכשיו",
+    "unenroll": "בטל הרשמה",
+    "courseContent": "תוכן הקורס",
+    "noBlocks": "אין בלוקי תוכן זמינים לקורס זה.",
+    "missingBlockTitle": "[שם חסר]",
+    "noLuminaJson": "קובץ lumina.json לא נמצא במאגר זה.",
+    "luminaJsonDescription": "מאגר זה אינו מכיל קובץ lumina.json עם מידע על מבנה הקורס.",
+    "commitInfo": "קומיט",
+    "commitDetails": "פרטי קומיט",
+    "commitSha": "SHA של קומיט",
+    "fetchedAt": "נשלף בתאריך",
+    "viewCommit": "צפה בקומיט",
+    "loading": "טוען",
+    "checkingCourse": "בודק זמינות קורס...",
+    "validatingRepository": "מאמת מאגר ושולף נתוני קורס",
+    "syncError": "סנכרון הקורס נכשל. אנא נסה שוב מאוחר יותר."
+  },
+  "communityCourseSync": {
+    "alreadyExists": "קורס זה כבר נמצא בספרייה שלך",
+    "addedSuccessfully": "הקורס נוסף בהצלחה לספרייה שלך",
+    "notFound": "מאגר זה לא קיים או שאינו מכיל קובץ lumina.json תקין",
+    "invalidRepository": "מידע מאגר לא תקין",
+    "fetchFailed": "אימות המאגר נכשל",
+    "unexpectedError": "אירעה שגיאה לא צפויה"
+  },
+  "questions": "שאלות",
+  "viewQuestions": "צפה בשאלות",
+  "learnWithAI": "למד עם בינה מלאכותית",
+  "filters": "מסננים",
+  "clearFilters": "נקה הכל",
+  "search": "חיפוש",
+  "searchQuestions": "חפש שאלות...",
+  "searchCourses": "חפש קורסים ומוסדות...",
+  "clearSearch": "נקה חיפוש",
+  "tryDifferentSearch": "נסה מונח חיפוש אחר או נקה את החיפוש כדי לראות את כל הקורסים.",
+  "modules": "מודולים",
+  "questionTypes": "סוגי שאלות",
+  "options": "אפשרויות",
+  "excludePartQuestions": "הוצא שאלות חלק",
+  "selectField": "בחר שדה...",
+  "questionsFilters": {
+    "filters": "מסננים",
+    "clearAll": "נקה הכל",
+    "activeFilters": "מסננים פעילים",
+    "filtersAppliedMessage": "{{count}} מסנן(ים) מוחל(ים). לחץ לניהול מסננים.",
+    "activeFiltersSummary": "{{count}} מסנן(ים) פעיל(ים)",
+    "showFilters": "הצג מסננים",
+    "hideFilters": "הסתר מסננים",
+    "addCondition": "הוסף תנאי",
+    "addGroup": "הוסף קבוצה",
+    "removeCondition": "הסר תנאי",
+    "removeGroup": "הסר קבוצה",
+    "and": "וגם",
+    "or": "או",
+    "selectField": "בחר שדה...",
+    "selectOperator": "בחר מפעיל...",
+    "enterValue": "הכנס ערך...",
+    "apply": "החל",
+    "cancel": "ביטול",
+    "modules": "מודולים",
+    "courses": "קורסים",
+    "questionTypes": "סוגי שאלות",
+    "options": "אפשרויות",
+    "excludePartQuestions": "הוצא שאלות חלק",
+    "excludePartQuestionsDescription": "הסתר שאלות שהן חלק משאלות אחרות",
+    "noItemsFound": "לא נמצאו {{type}} התואמים \"{{searchTerm}}\"",
+    "clearAllFilters": "נקה את כל המסננים",
+    "advancedFiltersActive": "מסננים מתקדמים פעילים",
+    "filtersActive": "מסננים פעילים",
+    "modulesSelected": "{{count}} מודולים",
+    "coursesSelected": "{{count}} קורסים",
+    "typesSelected": "{{count}} סוגים",
+    "fields": {
+      "text": "טקסט השאלה",
+      "id": "מזהה שאלה",
+      "hasParts": "שאלות מרובות חלקים"
+    },
+    "placeholders": {
+      "text": "חפש בטקסט השאלה...",
+      "modules": "בחר מודולים...",
+      "courses": "בחר קורסים...",
+      "types": "בחר סוגי שאלות...",
+      "id": "הזן מזהה שאלה..."
+    },
+    "types": {
+      "selection": "בחירה",
+      "numeric": "מספרי",
+      "text": "טקסט"
+    },
+    "operators": {
+      "equals": "שווה",
+      "notEquals": "לא שווה",
+      "contains": "מכיל",
+      "notContains": "לא מכיל",
+      "startsWith": "מתחיל ב",
+      "endsWith": "נגמר ב",
+      "in": "כולל",
+      "notIn": "לא כולל",
+      "isEmpty": "ריק",
+      "isNotEmpty": "לא ריק"
+    }
+  },
+  "mobileFilters": {
+    "title": "סנן שאלות",
+    "activeFilters": "מסננים פעילים",
+    "removeFilter": "הסר מסנן {{filter}}",
+    "expandAll": "הרחב הכל",
+    "collapseAll": "כווץ הכל",
+    "subjects": "מקצועות",
+    "difficulty": "רמת קושי",
+    "question-type": "סוג שאלה",
+    "modules": "מודולי למידה",
+    "options": {
+      "mathematics": "מתמטיקה",
+      "physics": "פיזיקה",
+      "chemistry": "כימיה",
+      "biology": "ביולוגיה",
+      "computer-science": "מדעי המחשב",
+      "beginner": "מתחיל",
+      "intermediate": "בינוני",
+      "advanced": "מתקדם",
+      "expert": "מומחה",
+      "multiple-choice": "רב ברירה",
+      "true-false": "נכון/לא נכון",
+      "short-answer": "תשובה קצרה",
+      "essay": "חיבור",
+      "algebra": "אלגברה",
+      "calculus": "חשבון אינפיניטסימלי",
+      "geometry": "גיאומטריה",
+      "statistics": "סטטיסטיקה",
+      "discrete-math": "מתמטיקה בדידה"
+    }
+  },
+  "noFiltersApplied": "לא הוחלו מסננים",
+  "filterResults": "תוצאות מסנן",
+  "searchResults": "תוצאות חיפוש",
+  "questionsFound": "שאלות נמצאו",
+  "searchFor": "חפש עבור",
+  "inBuilding": "בבנייה",
+  "login": "התחברות",
+  "loginRegister": "התחברות/הרשמה",
+  "register": "הרשמה",
+  "back": "חזור",
+  "backToCourse": "חזור ל{{courseName}}",
+  "backToCourses": "חזור לקורסים",
+  "logout": "התנתקות",
+  "logout.signingOut": "מתנתק...",
+  "logout.clearingData": "מנקה את הנתונים שלך בבטחה",
+  "logout.complete": "התנתקת בהצלחה",
+  "logout.thankYou": "תודה שהשתמשת באפליקציה שלנו!",
+  "logout.backToLogin": "חזור להתחברות",
+  "logout.redirecting": "מפנה לדף התחברות...",
+  "logout.sessionExpired": "תוקף ההתחברות פג",
+  "logout.sessionExpiredExplanation": "לביטחונך, אנו מנתקים אותך אוטומטית כאשר תוקף ההתחברות פג. אנא בחר באפשרות להמשיך.",
+  "contact": "צור קשר",
+  "searchUniversities": "חפש אוניברסיטאות...",
+  "advancedOptions": "אפשרויות מתקדמות",
+  "iAgreeToTerms": "אני מסכים לתנאים והתניות",
+  "mustAgreeToTerms": "עליך להסכים לתנאים והתניות",
+  "selectInstitution": "בחר מוסד לימוד",
+  "institution": "מוסד לימודי",
+  "selectDegree": "בחר תואר",
+  "iAgree": "אני מסכים",
+  "finish": "סיום",
+  "degrees": "תארים",
+  "degreesCount": "{{count}} תארים זמינים",
+  "available": "זמין",
+  "facultyOf": "הפקולטה ל",
+  "selectDegreeToViewDetails": "בחר תואר לצפייה בפרטים",
+  "university": "אוניברסיטה",
+  "faculty": "פקולטה",
+  "selectUniversity": "בחר אוניברסיטה",
+  "selectFaculty": "בחר פקולטה",
+  "selectUniversityFirst": "בחר אוניברסיטה תחילה",
+  "noDegreesAvailable": "אין תארים זמינים",
+  "noCourses": "אין קורסים",
+  "close": "סגור",
+  "notAvailable": "לא זמין",
+  "loading": "טוען...",
+  "loadingCourseTree": "טוען עץ קורס...",
+  "errorText": "שגיאה",
+  "errorLoadingDegrees": "שגיאה בטעינת התארים",
+  "setAsMyDegree": "הגדר כתואר שלי",
+  "removeAsMyDegree": "הסר כתואר שלי",
+  "registeredDegreeUpdated": "התואר הרשום עודכן בהצלחה",
+  "registeredDegreeCleared": "התואר הרשום נמחק",
+  "contactUsTitle": "צור קשר",
+  "contactUsPrompt": "לכל שאלה, נא חייגו {{phone}}.",
+  "courseNotFoundTitle": "הקורס לא נמצא",
+  "courseNotFoundDescription": "הקורס שאתה מחפש לא קיים.",
+  "browseUniversities": "עיין באוניברסיטאות",
+  "withdraw": "בטל הרשמה",
+  "enroll": "הירשם",
+  "settings": "הגדרות",
+  "settingsDescription": "נהל את החשבון וההעדפות שלך",
+  "personalInformation": "מידע אישי",
+  "personalInfoDescription": "עדכן את פרטי החשבון הבסיסיים שלך",
+  "academicInfoDescription": "פרטי התוכנית האקדמית הנוכחית שלך",
+  "dataManagement": "ניהול נתונים",
+  "dataManagementDescription": "יצא או יבא את נתוני הלמידה שלך",
+  "appearance": "מראה",
+  "language": "שפה",
+  "languagePreferenceDescription": "בחר את השפה המועדפת שלך לממשק",
+  "fontFamily": "גופן",
+  "fontPreferenceDescription": "בחר את הגופן המועדף עליך לנוחות קריאה טובה יותר",
+  "fontPreferenceUpdated": "העדפת הגופן עודכנה בהצלחה",
+  "failedToUpdateFontPreference": "כשלון בעדכון העדפת הגופן",
+  "shuffleQuestions": "ערבוב אפשרויות תשובה",
+  "shuffleQuestionsDescription": "ערבוב אקראי של סדר האפשרויות בשאלות רב ברירה",
+  "devMode": "מצב מפתח",
+  "devModeDescription": "הפעלת כלי מפתח נוספים ותכונות ניפוי באגים",
+  "devModeEnabled": "מצב מפתח מופעל",
+  "devModeDisabled": "מצב מפתח מושבת",
+  "devModeUpdated": "מצב מפתח עודכן בהצלחה",
+  "failedToUpdateDevMode": "כשלון בעדכון הגדרת מצב מפתח",
+  "shuffleQuestionsEnabled": "ערבוב מופעל",
+  "shuffleQuestionsDisabled": "ערבוב מושבת",
+  "toggleShuffleQuestions": "החלף מצב ערבוב שאלות",
+  "shuffleQuestionsUpdated": "הגדרת ערבוב שאלות עודכנה בהצלחה",
+  "failedToUpdateShuffleQuestions": "כשלון בעדכון הגדרת ערבוב שאלות",
+  "preview": "תצוגה מקדימה",
+  "previewHeading": "דג סקרן שט בים מאוכזב ולפתע מצא חברה",
+  "previewBody": "כך ייראה טקסט רגיל עם הגופן שנבחר.",
+  "previewSmall": "דוגמה לטקסט קטן לבדיקת קריאות.",
+  "onboardingQuickStart": "הגדרה מהירה",
+  "onboardingQuickStartDescription": "הגדר מחדש את מסלול הלמידה שלך עם תהליך ההדרכה המודרך שלנו.",
+  "name": "שם",
+  "save": "שמור",
+  "academicInformation": "מידע אקדמי",
+  "noAcademicInfo": "לא הוגדר מידע אקדמי",
+  "noDataAvailable": "אין נתונים זמינים",
+  "pageNotFoundTitle": "הדף לא נמצא",
+  "pageNotFoundDescription": "הדף שביקשת לא קיים. ודא את הכתובת או חזור לדף הראשי.",
+  "email": "אימייל",
+  "firstName": "שם פרטי",
+  "lastName": "שם משפחה",
+  "nameHelperText": "אנא הזן את שמך באותיות אנגליות בלבד",
+  "lastLogin": "התחברות אחרונה",
+  "password": "סיסמה",
+  "invalidEmail": "אימייל לא תקין",
+  "onlyEnglishLettersAndSpaces": "רק אותיות אנגליות ורווחים מותרים",
+  "passwordRequired": "סיסמה נדרשת",
+  "emailRequired": "אימייל נדרש",
+  "emailInvalid": "אנא ספק כתובת אימייל תקפה",
+  "passwordTooShortValidation": "הסיסמה חייבת להכיל לפחות 8 תווים",
+  "passwordTooLong": "הסיסמה לא יכולה לעלות על 100 תווים",
+  "firstNameRequired": "שם פרטי נדרש",
+  "firstNameTooLong": "השם הפרטי לא יכול לעלות על 50 תווים",
+  "lastNameRequired": "שם משפחה נדרש",
+  "lastNameTooLong": "שם המשפחה לא יכול לעלות על 50 תווים",
+  "termsRequired": "עליך להסכים לתנאי השירות",
+  "passwordTooShortLogin": "הסיסמה חייבת להכיל לפחות 6 תווים",
+  "submit": "שלח",
+  "yes": "כן",
+  "no": "לא",
+  "answer": {
+    "yes": "כן",
+    "no": "לא",
+    "true": "נכון",
+    "false": "לא נכון"
+  },
+  "markNotAnswer": "לא זו התשובה",
+  "previous": "הקודם",
+  "next": "הבא",
+  "lost": "הפסק",
+  "physics": "פיזיקה",
+  "loginFailed": "התחברות נכשל",
+  "viteReact": "Vite + React",
+  "countIs": "המונה הוא {{count}}",
+  "editHomeAndSave": "ערוך את src/pages/Home.tsx ושמור לבדיקת HMR",
+  "projectUsesReactVite": "פרויקט זה משתמש ב-React עם Vite",
+  "clickViteLogoToLearnMore": "לחץ על לוגו Vite כדי ללמוד עוד",
+  "homeHeroTitle": "ברוכים הבאים ללומינה",
+  "homeHeroSubtitle": "גלו את מסלול הלמידה המותאם אישית שלכם",
+  "getStarted": "התחילו",
+  "learnMore": "למידע נוסף",
+  "welcomeBack": "ברוכים השבים",
+  "signInToContinue": "התחבר כדי להמשיך במסע הלמידה שלך",
+  "dontHaveAccount": "אין לך חשבון?",
+  "signUp": "הירשם",
+  "forgotPassword": "שכחת סיסמה?",
+  "resetPassword": "איפוס סיסמה",
+  "enterEmail": "הכנס את האימייל שלך",
+  "enterFirstName": "הכנס את השם הפרטי שלך",
+  "enterLastName": "הכנס את שם המשפחה שלך",
+  "enterPassword": "הכנס את הסיסמה שלך",
+  "signIn": "התחבר",
+  "signingIn": "מתחבר...",
+  "signingOut": "מתנתק...",
+  "signInWithEmail": "התחבר עם אימייל",
+  "orContinueWith": "או המשך עם",
+  "authenticating": "מאמת זהות...",
+  "pleaseWaitWhileWeSignYouIn": "אנא המתן בזמן שאנו מחברים אותך",
+  "authenticationFailed": "אימות זהות נכשל",
+  "authenticationSuccessful": "אימות זהות הצליח",
+  "redirectingToLogin": "מפנה לדף התחברות",
+  "redirectingToApplication": "מפנה לאפליקציה",
+  "confirmLogout": "האם אתה בטוח שברצונך להתנתק?",
+  "loggingOut": "מתנתק...",
+  "cancel": "ביטול",
+  "createAccount": "הירשם",
+  "joinUsToday": "הצטרף אלינו היום והתחל את מסע הלמידה שלך",
+  "registrationError": "שגיאת הרשמה",
+  "goToLogin": "עבור להתחברות",
+  "creatingAccount": "מתחבר...",
+  "joinOurCommunity": "הירשם לקהילה והתחל את מסע הלמידה שלך",
+  "alreadyHaveAccount": "יש לך חשבון?",
+  "confirmPassword": "אימות סיסמה",
+  "agreeToTerms": "אני מסכים ל",
+  "termsOfService": "תנאי השירות",
+  "tos": {
+    "title": "תנאי השירות",
+    "lastUpdated": "עודכן לאחרונה: {{date}}",
+    "sections": {
+      "acceptance": {
+        "title": "1. קבלת התנאים",
+        "content": "על ידי גישה ושימוש בלומינה, אתה מקבל ומסכים להיקשר לתנאי השירות הללו ולמדיניות הפרטיות שלנו. אם אינך מסכים לציית לתנאים הללו, אנא אל תשתמש בשירות זה."
+      },
+      "description": {
+        "title": "2. תיאור השירות",
+        "content": "לומינה היא פלטפורמה חינוכית המספקת מסלולי למידה מותאמים אישית, שאלות אינטראקטיביות ומעקב אחר התקדמות במקצועות אקדמיים. אנו משתמשים בבינה מלאכותית כדי לשפר את חוויית הלמידה שלך."
+      },
+      "eligibility": {
+        "title": "3. זכאות משתמש",
+        "content": "עליך להיות בן 13 לפחות כדי להשתמש בלומינה. אם אתה מתחת לגיל 18, עליך לקבל אישור מהורה או אפוטרופוס. על ידי שימוש בשירות שלנו, אתה מצהיר שאתה עומד בדרישות הגיל הללו."
+      },
+      "account": {
+        "title": "4. חשבונות משתמש",
+        "content": "אתה אחראי לשמירה על סודיות פרטי הכניסה לחשבון שלך ועל כל הפעילויות המתרחשות תחת החשבון שלך. אתה מסכים להודיע לנו מיד על כל שימוש לא מורשה בחשבונך."
+      },
+      "usage": {
+        "title": "5. שימוש מקובל",
+        "content": "אתה מסכים להשתמש בלומינה רק למטרות חינוכיות חוקיות. אינך רשאי להשתמש בשירות שלנו כדי להפר חוקים, לפגוע בזכויות אחרים, להפיץ תוכן זדוני או להפריע לתפעול הפלטפורמה."
+      },
+      "content": {
+        "title": "6. תוכן וקניין רוחני",
+        "content": "כל התוכן החינוכי, השאלות והחומרים בלומינה מוגנים על ידי חוקי קניין רוחני. תוכל להשתמש בתוכן זה למטרות חינוכיות אישיות בלבד. כל הפצה מחדש או שימוש מסחרי אסור ללא אישור בכתב."
+      },
+      "userContent": {
+        "title": "7. תוכן שנוצר על ידי משתמש",
+        "content": "כל תוכן שאתה שולח, כולל תשובות, משוב או הגשות, הופך לחלק מהרשומה החינוכית שלך. אתה שומר על הבעלות על התוכן המקורי שלך אך מעניק לנו רישיון להשתמש בו לשיפור הפלטפורמה וניתוח נתונים."
+      },
+      "privacy": {
+        "title": "8. פרטיות והגנת נתונים",
+        "content": "הפרטיות שלך חשובה לנו. אנא עיין במדיניות הפרטיות שלנו כדי להבין כיצד אנו אוספים, משתמשים ומגנים על המידע האישי והנתונים החינוכיים שלך."
+      },
+      "fees": {
+        "title": "9. עמלות ותשלום",
+        "content": "הגישה הבסיסית ללומינה עשויה להיות חינמית, אך תכונות פרימיום עשויות לדרוש תשלום. כל העמלות נחשפות בבירור לפני הרכישה. מדיניות החזר כספי משתנה לפי סוג המנוי ותיתקשר בבירור."
+      },
+      "termination": {
+        "title": "10. סיום חשבון",
+        "content": "כל צד יכול לסיים את החשבון שלך בכל עת. אנו שומרים לעצמנו את הזכות להשעות או לסיים חשבונות המפרים את התנאים הללו. עם הסיום, הגישה שלך לשירות תיפסק."
+      },
+      "disclaimers": {
+        "title": "11. הבהרות",
+        "content": "לומינה מסופקת 'כפי שהיא' ללא אחריות מכל סוג שהוא. איננו מבטיחים שהשירות יהיה רציף, ללא שגיאות, או שכל התוכן החינוכי מדויק לחלוטין."
+      },
+      "limitation": {
+        "title": "12. הגבלת אחריות",
+        "content": "במלוא המידה המותרת על פי חוק, לומינה ומפעיליה לא יהיו אחראים לכל נזק עקיף, מקרי, מיוחד או נובע הנובע מהשימוש שלך בשירות."
+      },
+      "changes": {
+        "title": "13. שינויים בתנאים",
+        "content": "אנו עשויים לעדכן את תנאי השירות הללו מעת לעת. נודיע לך על שינויים משמעותיים באמצעות דוא\"ל או התראות פלטפורמה. השימוש המתמשך שלך מהווה הסכמה לתנאים המעודכנים."
+      },
+      "contact": {
+        "title": "14. פרטי התקשרות",
+        "content": "אם יש לך שאלות לגבי תנאי השירות הללו, אנא צור איתנו קשר דרך ערוצי התמיכה שלנו או שירות הלקוחות. אנו שואפים להגיב לכל הפניות במהירות."
+      }
+    }
+  },
+  "and": "ו",
+  "privacyPolicy": "מדיניות הפרטיות",
+  "privacy": {
+    "title": "מדיניות הפרטיות",
+    "lastUpdated": "עודכן לאחרונה: {{date}}",
+    "sections": {
+      "introduction": {
+        "title": "1. מבוא",
+        "content": "בלומינה, אנו מחויבים להגן על הפרטיות והמידע האישי שלך. מדיניות הפרטיות הזו מסבירה כיצד אנו אוספים, משתמשים, חושפים ומגנים על המידע שלך כאשר אתה משתמש בפלטפורמת החינוך שלנו. אנא קרא את המדיניות הזו בקפידה כדי להבין את הנוהגים שלנו."
+      },
+      "informationCollected": {
+        "title": "2. מידע שאנו אוספים",
+        "content": "אנו אוספים מידע שאתה מספק לנו ישירות, כגון כאשר אתה יוצר חשבון, ממלא את הפרופיל שלך, עונה על שאלות או יוצר איתנו קשר. זה כולל את השם שלך, כתובת דוא\"ל, מידע חינוכי, התקדמות בלמידה וכל תוכן שאתה שולח. אנו גם אוספים אוטומטית מידע מסוים על המכשיר שלך ועל איך אתה מתקשר עם הפלטפורמה שלנו."
+      },
+      "howWeUse": {
+        "title": "3. כיצד אנו משתמשים במידע שלך",
+        "content": "אנו משתמשים במידע שלך כדי לספק ולשפר את השירותים החינוכיים שלנו, להתאים אישית את חוויית הלמידה שלך, לעקוב אחר ההתקדמות שלך, לספק המלצות, לתקשר איתך ולהבטיח את אבטחת הפלטפורמה. אנו עשויים גם להשתמש בנתונים מצטברים ולא ניתנים לזיהוי למחקר וניתוח כדי לשפר את השירותים שלנו."
+      },
+      "informationSharing": {
+        "title": "4. שיתוף וחשיפת מידע",
+        "content": "אנחנו לא מוכרים, סוחרים או משכירים את המידע האישי שלך לצדדים שלישיים. אנו עשויים לשתף את המידע שלך עם ספקי שירות שמסייעים לנו להפעיל את הפלטפורמה שלנו, כאשר נדרש על פי חוק, או כדי להגן על הזכויות שלנו. כל ספקי שירות חיצוניים מחויבים בחוזה להגן על המידע שלך."
+      },
+      "dataStorage": {
+        "title": "5. אחסון נתונים ואבטחה",
+        "content": "אנו מיישמים אמצעים טכניים וארגוניים מתאימים כדי להגן על המידע האישי שלך מפני גישה לא מורשית, שינוי, חשיפה או השמדה. הנתונים שלך מאוחסנים בשרתים מאובטחים עם הצפנה ובקרות גישה. עם זאת, אף שיטת העברה באינטרנט אינה 100% מאובטחת."
+      },
+      "dataRetention": {
+        "title": "6. שמירת נתונים",
+        "content": "אנו שומרים את המידע האישי שלך כל עוד שזה נחוץ לספק את השירותים שלנו, לעמוד בחובות חוקיים, לפתור מחלוקות ולאכוף את ההסכמים שלנו. תוכל לבקש מחיקה של החשבון שלך והנתונים הקשורים בכל עת, כפוף לדרישות חוקיות."
+      },
+      "userRights": {
+        "title": "7. הזכויות והבחירות שלך",
+        "content": "יש לך את הזכות לגשת, לעדכן, לתקן או למחוק את המידע האישי שלך. אתה יכול גם לבחור לא לקבל תקשורת מסוימת ולשלוט באופן שבו אנו משתמשים במידע שלך להמלצות. צור איתנו קשר כדי לממש את הזכויות הללו או אם יש לך שאלות על הנתונים שלך."
+      },
+      "cookies": {
+        "title": "8. עוגיות וטכנולוגיות מעקב",
+        "content": "אנו משתמשים בעוגיות וטכנולוגיות מעקב דומות כדי לשפר את החוויה שלך, לנתח דפוסי שימוש ולספק תוכן מותאם אישית. תוכל לשלוט בהגדרות העוגיות דרך העדפות הדפדפן שלך. ייתכן שחלק מהתכונות לא יפעלו כראוי אם תשבית עוגיות."
+      },
+      "childrensPrivacy": {
+        "title": "9. פרטיות ילדים",
+        "content": "השירות שלנו לא מיועד לילדים מתחת לגיל 13. אנו לא אוספים ביודעין מידע אישי מילדים מתחת לגיל 13. אם אתה הורה או אפוטרופוס ומאמין שהילד שלך סיפק לנו מידע אישי, אנא צור איתנו קשר מיד."
+      },
+      "internationalTransfers": {
+        "title": "10. העברות נתונים בינלאומיות",
+        "content": "אם אתה ניגש לשירות שלנו מחוץ למדינה שבה השרתים שלנו ממוקמים, המידע שלך עלול להיות מועבר חוצה גבולות בינלאומיים. אנו מבטיחים שאמצעי הגנה מתאימים קיימים כדי להגן על המידע שלך במהלך העברות כאלה."
+      },
+      "thirdPartyLinks": {
+        "title": "11. קישורים ושירותים של צד שלישי",
+        "content": "הפלטפורמה שלנו עשויה להכיל קישורים לאתרי אינטרנט או שירותים של צד שלישי. אנחנו לא אחראים לנוהגי הפרטיות של צדדים שלישיים אלה. אנו מעודדים אותך לעיין במדיניות הפרטיות של כל אתר צד שלישי שאתה מבקר בו."
+      },
+      "changes": {
+        "title": "12. שינויים במדיניות פרטיות זו",
+        "content": "אנו עשויים לעדכן את מדיניות הפרטיות הזו מעת לעת כדי לשקף שינויים בנוהגים שלנו או דרישות חוקיות. נודיע לך על שינויים משמעותיים באמצעות דוא\"ל או התראות פלטפורמה. השימוש המתמשך שלך בשירות שלנו מהווה הסכמה למדיניות המעודכנת."
+      },
+      "contact": {
+        "title": "13. צור קשר",
+        "content": "אם יש לך שאלות, דאגות או בקשות לגבי מדיניות הפרטיות הזו או נוהגי הנתונים שלנו, אנא צור איתנו קשר דרך ערוצי התמיכה שלנו. אנו מחויבים לטפל בדאגות הפרטיות שלך במהירות ובפירוט."
+      },
+      "consent": {
+        "title": "14. ההסכמה שלך",
+        "content": "על ידי שימוש בפלטפורמה שלנו, אתה מסכים לאיסוף, שימוש וחשיפה של המידע שלך כמתואר במדיניות הפרטיות הזו. אם אתה לא מסכים עם הנוהגים שלנו, אנא אל תשתמש בשירות שלנו."
+      }
+    }
+  },
+  "passwordTooShort": "הסיסמה חייבת להיות לפחות 6 תווים",
+  "passwordsDoNotMatch": "הסיסמאות אינן תואמות",
+  "degree": {
+    "label": "תואר",
+    "noCourses": "אין קורסים זמינים עבור תואר זה",
+    "coursesCount": "קורסים בתואר ({{count}})",
+    "loading": "טוען...",
+    "error": "שגיאה בטעינת התואר"
+  },
+  "advancedSection": "מתקדם",
+  "addAllDegreeCourses": "הוסף את כל הקורסים הרלוונטיים לתואר למסלול שלך",
+  "myJourney": {
+    "title": "המסלול שלי"
+  },
+  "navigation": {
+    "home": "בית",
+    "degrees": "תארים",
+    "faculties": "פקולטות",
+    "questions": "שאלות",
+    "profile": "התחברות",
+    "settings": "הגדרות"
+  },
+  "myCourses": {
+    "title": "הקורסים שלי",
+    "subtitle": "קורסים שאתה לוקח כרגע",
+    "noCourses": "עדיין לא רשום לאף קורס.",
+    "learningProgress": "התקדמות בלמידה",
+    "totalCourses": "סך כל הקורסים",
+    "inProgress": "בתהליך",
+    "completed": "הושלם",
+    "all": "כל הקורסים",
+    "overallProgress": "התקדמות כללית",
+    "viewCourse": "צפה בקורס",
+    "getStartedWithCourses": "התחל על ידי חקירת קטלוג הקורסים שלנו",
+    "browseCourses": "עיין בקורסים"
+  },
+  "myDegree": "התואר שלי",
+  "myDegree.set": "הגדר כתואר שלי",
+  "myDegree.remove": "הסר כתואר שלי",
+  "prerequisiteCompletion": {
+    "title": "לסמן דרישות קדם כהושלמו?",
+    "description": "אתה עומד לסמן את \"{{courseName}}\" כהושלם. האם תרצה גם לסמן את כל קורסי דרישות הקדם שלו כהושלמו?",
+    "prerequisitesList": "דרישות קדם",
+    "cancel": "ביטול",
+    "markOnlyThis": "רק הקורס הזה",
+    "markWithPrerequisites": "סמן את כל דרישות הקדם"
+  },
+  "about": "אודות",
+  "aboutTitle": "אודות Lumina",
+  "aboutMissionTitle": "המשימה שלנו",
+  "aboutMissionDescription": "Lumina מוקדשת לעזור לסטודנטים לנווט במסע האקדמי שלהם על ידי מתן מידע מקיף על אוניברסיטאות, פקולטות, תארים וקורסים. אנו שואפים להפוך תכנון חינוכי לנגיש ושקוף.",
+  "aboutFeaturesTitle": "תכונות עיקריות",
+  "aboutFeature1": "עיין באוניברסיטאות ובפקולטות שלהן",
+  "aboutFeature2": "חקור תארים ומגוון קורסים",
+  "aboutFeature3": "תכנן את המסע האקדמי שלך עם הכלים האינטראקטיביים שלנו",
+  "aboutFeature4": "גש למידע מפורט על קורסים ומודולים",
+  "aboutContactTitle": "צור קשר",
+  "aboutContactDescription": "יש לך שאלות או צריך תמיכה? אנחנו כאן כדי לעזור לך למצות את המרב מהמסע החינוכי שלך.",
+  "support": "תמיכה",
+  "supportTitle": "תמיכה",
+  "contactUs": "צור קשר",
+  "supportContactDescription": "אם יש לך שאלות או שאתה זקוק לסיוע, אל תהסס לפנות לצוות התמיכה שלנו.",
+  "faqTitle": "שאלות נפוצות",
+  "faqDescription": "עיין במדור השאלות הנפוצות שלנו לקבלת תשובות לשאלות נפוצות.",
+  "tree": {
+    "searchPlaceholder": "חפש מודולים...",
+    "searchAriaLabel": "חפש צמתים בעץ",
+    "centerButton": "מרכז"
+  },
+  "viewMode": {
+    "treeView": "תצוגת עץ",
+    "listView": "תצוגת רשימה"
+  },
+  "progress": {
+    "notStarted": "לא התחיל",
+    "inProgress": "{{progress}}% הושלם",
+    "completed": "הושלם"
+  },
+  "goToCourse": "עבור אל הקורס",
+  "goToModule": "עבור אל המודול",
+  "prerequisites": "דרישות קדם",
+  "noPrerequisites": "אין דרישות קדם נדרשות",
+  "zoom": {
+    "zoomIn": "התקרב",
+    "zoomOut": "התרחק",
+    "zoomOutAriaLabel": "התרחק לתצוגה מלאה",
+    "backToModule": "חזור ל{{moduleName}}",
+    "overview": "סקירה כללית"
+  },
+  "linkNode": {
+    "externalCourse": "קורס חיצוני",
+    "syncFailed": "נכשל בסנכרון הקורס",
+    "navigationFailed": "נכשל בפתיחת הקורס",
+    "syncing": "מסנכרן קורס..."
+  },
+  "highlightMode": {
+    "label": "מצב הדגשה",
+    "treeDisplaySettings": "הגדרות תצוגת עץ",
+    "none": "ללא",
+    "prerequisites": "דרישות קדם ישירות",
+    "prerequisites-recursive": "כל דרישות הקדם",
+    "postrequisites": "תלויות-עוקבות ישירות",
+    "postrequisites-recursive": "כלל תלויות-עוקבות",
+    "maxNodesPerLevel": "מספר צמתים מקסימלי ברמה",
+    "maxNodesPerColumn": "מספר צמתים מקסימלי בעמודה",
+    "maxNodesPerRow": "מספר צמתים מקסימלי בשורה",
+    "nodes": "צמתים",
+    "groups": {
+      "prerequisites": "דרישות קדם",
+      "postrequisites": "דרישות אחר"
+    }
+  },
+  "searchDegrees": "חפש תארים...",
+  "noDegreesFound": "לא נמצאו תארים התואמים לחיפוש שלך",
+  "markAsComplete": "סמן כהושלם",
+  "completed": "הושלם",
+  "inProgress": "בתהליך",
+  "enrolledOn": "נרשם ב",
+  "moduleDetails": "פרטי מודול עבור {{moduleName}}",
+  "moduleDialogDescription": "מידע ופרטים על המודול יוצגו כאן.",
+  "noSubModules": "למודול זה אין תת-מודולים.",
+  "learningResourcesTitle": "משאבי למידה",
+  "learningResourcesDescription": "שלח משאב למידה לעיבוד על ידי מערכות ה-AI שלנו. אנו מעריכים את תרומתך לשיפור הפלטפורמה שלנו.",
+  "resourceUrlLabel": "כתובת המשאב",
+  "resourceUrlPlaceholder": "https://example.com/resource",
+  "resourceDescriptionPlaceholder": "הוסף פרטים נוספים (לא חובה)",
+  "submitResource": "שלח משאב",
+  "resourceUrlRequired": "כתובת המשאב נדרשת",
+  "resourceUrlInvalid": "אנא הזן כתובת תקפה המתחילה ב־http:// או https://",
+  "learningResourceEmailSubject": "הגשת משאב למידה חדש",
+  "learningResourceEmailBody": "שלום,\n\nברצוני להגיש את משאב הלמידה הבא לבדיקה:\n\n{{resourceUrl}}\n\n{{description}}\n\nתודה על זמנך.\n\nבברכה",
+  "learningResources": "משאבי למידה",
+  "errorLoadingResources": "שגיאה בטעינת משאבים",
+  "noLearningResources": "אין משאבי למידה זמינים",
+  "videoResource": "וידאו",
+  "resource": "משאב",
+  "relevanceScore": "ציון רלוונטיות",
+  "viewResource": "צפה במשאב",
+  "submitting": "שולח...",
+  "submissionFailed": "השליחה נכשלה",
+  "courseQuestions": "שאלות לקורס",
+  "moduleQuestions": "שאלות למודול",
+  "questionsCount": "נמצאו {{count}} שאלות",
+  "noQuestionsFound": "לא נמצאו שאלות עבור קורס זה.",
+  "claudeRedirect": {
+    "title": "צריך עזרה להבין את השאלה?",
+    "description": "קבל עזרה מבינה מלאכותית להבין את השאלה, את התשובה שלך, וללמוד את הגישה הנכונה.",
+    "button": "קבל עזרה מ-Claude AI",
+    "learnButton": "למד עם Claude",
+    "helpTitle": "צריך עזרה להבין?",
+    "helpDescription": "קבל עזרה אישית מבינה מלאכותית כדי להבין את השאלה ולשפר את הלמידה שלך."
+  },
+  "wrongAnswer": "התשובה הזו עשויה להיות שגויה. האם תרצה עזרה להבין למה?",
+  "answerExplanation": "הסבר התשובה",
+  "needHelp": "צריך עזרה?",
+  "answerSubmitted": "התשובה נשלחה בהצלחה!",
+  "submissionSuccessful": "השליחה הושלמה בהצלחה!",
+  "correctAnswer": "תשובה נכונה!",
+  "incorrectAnswer": "תשובה שגויה.",
+  "showCorrectAnswer": "הצג תשובה נכונה",
+  "selectAnswer": {
+    "required": "אנא בחר תשובה לפני השליחה."
+  },
+  "yourAnswer": "התשובה שלך:",
+  "question": "שאלה",
+  "brainstorm": {
+    "title": "לעבוד על השאלה ביחד?",
+    "description": "בקש מהבינה המלאכותית להדריך אותך בלי לחשוף את התשובה הסופית.",
+    "button": "בינה מלאכותית, למד אותי"
+  },
+  "questionParts": "חלקי השאלה:",
+  "part": "חלק",
+  "partNumber": "חלק {{number}}",
+  "multiPart": "רב-חלקי",
+  "multiPartQuestion": "לשאלה זו יש {{count}} חלקים כמתואר לעיל.",
+  "answeredParts": "חלקים שנענו",
+  "partPlaceholder": "זו שאלה רב-חלקית. יש לענות על כל חלק בנפרד.",
+  "voidQuestion": "זו שאלה מקיפה הדורשת תשובה כתובה מפורטת. אנא השתמש בעזרת הבינה המלאכותית למטה כדי להדריך את הלמידה שלך.",
+  "allPartsRequired": "יש לענות על כל חלקי השאלה.",
+  "submission": {
+    "stats": "היסטוריית ההגשות שלך",
+    "totalAttempts": "סך כל הניסיונות",
+    "correct": "נכון",
+    "incorrect": "לא נכון",
+    "successRate": "אחוז הצלחה",
+    "lastSubmitted": "הוגש לאחרונה",
+    "noSubmissions": "עדיין אין הגשות",
+    "attemptNumber": "ניסיון {{number}}",
+    "submittedAt": "הוגש ב",
+    "yourPerformance": "הביצועים שלך",
+    "practiceMore": "תרגל עוד כדי לשפר את הציון שלך!",
+    "wellDone": "כל הכבוד! המשך להתאמן.",
+    "perfect": "מושלם! השגת שליטה בשאלה זו.",
+    "recentSubmissions": "הגשות אחרונות",
+    "viewAllSubmissions": "צפה בכל ההגשות",
+    "submissionHistory": "היסטוריית הגשות"
+  },
+  "questionList": {
+    "submissionStats": "סטטיסטיקות הגשות",
+    "questionsAttempted": "שאלות שנוסו",
+    "questionsNotAttempted": "שאלות שלא נוסו",
+    "overallSuccessRate": "אחוז הצלחה כולל",
+    "totalSubmissions": "סך כל ההגשות",
+    "correctAnswers": "תשובות נכונות",
+    "incorrectAnswers": "תשובות שגויות",
+    "lastAttempt": "ניסיון אחרון",
+    "attempts": "{{count}} ניסיונות",
+    "successRate": "{{rate}}% הצלחה",
+    "answeredCorrectly": "נענה נכון",
+    "answeredIncorrectly": "התשובה האחרונה היתה שגויה",
+    "notAttempted": "עדיין לא נוסה",
+    "loadingSubmissions": "טוען היסטוריית הגשות...",
+    "loadingData": "טוען נתונים...",
+    "empty": "אין שאלות זמינות",
+    "totalQuestions": "סך כל השאלות",
+    "withFeedback": "עם משוב",
+    "liked": "מועדף",
+    "disliked": "לא מועדף",
+    "loadingFeedback": "טוען משוב..."
+  },
+  "performanceIndicator": {
+    "yourPerformance": "הביצועים שלך",
+    "successRate": "{{rate}}% אחוז הצלחה",
+    "totalAttempts": "{{count}} ניסיונות",
+    "recentSubmissions": "הגשות אחרונות",
+    "attemptNumber": "ניסיון מס' {{number}}",
+    "showingRecent": "מציג {{count}} מתוך {{total}} ניסיונות",
+    "ariaLabel": "{{rate}}% אחוז הצלחה מתוך {{attempts}} ניסיונות",
+    "excellentMessage": "מעולה! שלטת בשאלה הזו.",
+    "goodMessage": "כל הכבוד! הבנת היטב את הנושא.",
+    "fairMessage": "המשך להתאמן כדי לשפר את ההבנה.",
+    "poorMessage": "אל תוותר! תרגול עושה שלמות."
+  },
+  "questionModules": {
+    "title": "מודולים רלוונטיים",
+    "singleModule": "מודול רלוונטי",
+    "viewModule": "צפה במודול",
+    "compact": "הצג {{count}} מודולים",
+    "singleCompact": "מודול אחד"
+  },
+  "error": {
+    "loadingQuestions": "שגיאה בטעינת השאלות.",
+    "courseQuestions": "לא ניתן לטעון את שאלות הקורס.",
+    "moduleQuestions": "לא ניתן לטעון שאלות למודול.",
+    "invalidPart": "שגיאה: חלק שאלה לא תקין",
+    "missingPartId": "שגיאה: חסר מזהה חלק",
+    "missingQuestionText": "שגיאה: חסר טקסט שאלה",
+    "invalidOptions": "שגיאה: אפשרויות תשובה לא תקינות",
+    "noOptions": "שגיאה: אין אפשרויות תשובה זמינות",
+    "invalidParts": "שגיאה: חלקי שאלה לא תקינים",
+    "partRenderError": "שגיאה: לא ניתן להציג חלק שאלה",
+    "partsRenderError": "שגיאה: לא ניתן להציג חלקי שאלה",
+    "inputRenderError": "שגיאה: לא ניתן להציג קלט",
+    "imageRenderError": "שגיאה: לא ניתן להציג תמונה",
+    "renderingError": "שגיאה: לא ניתן להציג חלק שאלה",
+    "componentError": "שגיאת רכיב שאלה",
+    "componentErrorMessage": "אירעה שגיאה בלתי צפויה בעת הצגת השאלה. אנא נסה לרענן את הדף או פנה לתמיכה אם הבעיה נמשכת.",
+    "auth": {
+      "invalidCredentials": "אימייל או סיסמה שגויים. אנא בדוק את פרטי הכניסה ונסה שוב.",
+      "userNotFound": "משתמש לא נמצא. אנא בדוק את כתובת האימייל.",
+      "registrationFailed": "ההרשמה נכשלה. אנא נסה שוב.",
+      "userExists": "חשבון עם כתובת אימייל זו כבר קיים. אנא נסה להתחבר במקום זאת, או השתמש בכתובת אימייל אחרת.",
+      "authenticationRequired": "נדרש אימות זהות. אנא התחבר.",
+      "invalidToken": "פג תוקף ההתחברות. אנא התחבר מחדש.",
+      "loginFailed": "ההתחברות נכשלה. אנא נסה שוב.",
+      "validationFailed": "אנא בדוק את הפרטים ונסה שוב.",
+      "weakPassword": "הסיסמה חלשה מדי. אנא השתמש לפחות ב-8 תווים עם שילוב של אותיות, מספרים וסימנים.",
+      "invalidEmail": "אנא הזן כתובת אימייל תקינה.",
+      "networkError": "שגיאת רשת. אנא בדוק את חיבור האינטרנט ונסה שוב.",
+      "serverError": "שגיאת שרת. אנא נסה שוב מאוחר יותר.",
+      "serviceUnavailable": "השירות אינו זמין זמנית. אנא נסה שוב מאוחר יותר.",
+      "timeout": "בקשה פגה. אנא נסה שוב."
+    },
+    "somethingWentWrong": "משהו השתבש. אנא נסה לרענן את הדף.",
+    "404": {
+      "title": "הדף לא נמצא",
+      "description": "הדף שאתה מחפש לא קיים או הועבר למקום אחר.",
+      "helpText": "אם אתה מאמין שזו טעות, אנא פנה לתמיכה."
+    },
+    "403": {
+      "title": "הגישה נדחתה",
+      "description": "אין לך הרשאה לגשת לדף זה."
+    },
+    "500": {
+      "title": "שגיאת שרת",
+      "description": "אירעה שגיאה בלתי צפויה בשרתים שלנו. אנא נסה שוב מאוחר יותר."
+    },
+    "generic": {
+      "title": "משהו השתבש",
+      "description": "אירעה שגיאה בלתי צפויה. אנא נסה שוב."
+    },
+    "goHome": "חזרה לדף הבית",
+    "goBack": "חזרה",
+    "connectionFailed": "החיבור נכשל",
+    "networkMessage": "אנא בדוק את חיבור האינטרנט שלך ונסה שוב.",
+    "loadingFailed": "טעינת השאלה נכשלה",
+    "generalMessage": "משהו השתבש בעת טעינת השאלה."
+  },
+  "passwordComplexity": "הסיסמה חייבת להכיל לפחות אות קטנה אחת, אות גדולה אחת ומספר אחד.",
+  "passwordStrength": {
+    "label": "חוזק סיסמה",
+    "tooWeak": "חלשה מאוד",
+    "weak": "חלשה",
+    "medium": "בינונית",
+    "strong": "חזקה"
+  },
+  "verifyOtp": "אימות קוד חד-פעמי",
+  "otpSentTo": "קוד חד-פעמי נשלח ל",
+  "enterVerificationCode": "הזן קוד אימות",
+  "resetPasswordDescription": "הזן את כתובת האימייל שלך למטה ואנו נשלח לך קישור לאיפוס הסיסמה שלך.",
+  "newPassword": "סיסמה חדשה",
+  "useADifferentEmail": "השתמש באימייל אחר",
+  "resetPasswordRequestFailed": "שליחת אימייל לאיפוס סיסמה נכשלה. אנא נסה שוב.",
+  "backToLogin": "חזרה להתחברות",
+  "enterNewPassword": "הכנס סיסמה חדשה",
+  "confirmNewPassword": "אשר סיסמה חדשה",
+  "passwordResetSuccess": "איפוס סיסמה הושלם בהצלחה",
+  "passwordResetSuccessMessage": "הסיסמה שלך אופסה בהצלחה. כעת תוכל להתחבר עם הסיסמה החדשה שלך.",
+  "feedback": {
+    "like": "אהבתי",
+    "dislike": "לא אהבתי",
+    "questionFeedback": "משוב על השאלה",
+    "positive": "חיובי",
+    "difficultyRating": "דירוג קושי",
+    "difficulty": {
+      "label": "קושי",
+      "veryEasy": "קל מאוד",
+      "easy": "קל",
+      "medium": "בינוני",
+      "hard": "קשה",
+      "veryHard": "קשה מאוד"
+    },
+    "relevanceRating": "דירוג רלוונטיות",
+    "relevance": {
+      "label": "רלוונטיות",
+      "notRelevant": "לא רלוונטי",
+      "slightlyRelevant": "רלוונטי במעט",
+      "moderatelyRelevant": "רלוונטי במידה בינונית",
+      "veryRelevant": "רלוונטי מאוד",
+      "extremelyRelevant": "רלוונטי ביותר",
+      "moduleContext": "מודול",
+      "feedbackLabel": "משוב נוסף",
+      "feedbackPlaceholder": "למה לדעתך השאלה הזו רלוונטית או לא רלוונטית למודול הזה?",
+      "explanation": "דרג כמה השאלה הזו רלוונטית למודול הספציפי"
+    },
+    "comprehensive": {
+      "title": "משוב על השאלה",
+      "subtitle": "עזור לשפר את השאלה הזו",
+      "likeSection": "דירוג כללי",
+      "difficultySection": "רמת קושי",
+      "relevanceSection": "רלוונטיות למודול",
+      "submit": "שלח משוב",
+      "readyToSubmit": "מוכן לשליחה",
+      "helpText": "המשוב שלך עוזר לשפר את חוויית הלמידה לכולם"
+    },
+    "summary": {
+      "title": "סיכום משוב",
+      "needsReview": "דורש בדיקה",
+      "likeRatio": "יחס לייקים",
+      "avgDifficulty": "קושי ממוצע",
+      "avgRelevance": "רלוונטיות ממוצעת",
+      "totalVotes": "הצבעות",
+      "ratings": "דירוגים",
+      "likeBreakdown": "פירוט לייק/דיסלייק",
+      "difficultyDistribution": "התפלגות קושי",
+      "relevanceDistribution": "התפלגות רלוונטיות",
+      "insights": "תובנות",
+      "highlyLiked": "השאלה הזו מקבלת הרבה לייקים מהמשתמשים",
+      "easyQuestion": "זו נחשבת לשאלה קלה",
+      "challengingQuestion": "זו שאלה מאתגרת",
+      "highlyRelevant": "השאלה הזו רלוונטית מאוד למודול"
+    }
+  },
+  "mathCharacterMap": {
+    "title": "תווים מתמטיים בשאלה זו",
+    "description": "לחץ על כל תו כדי להעתיק אותו ללוח, או לחץ על סמל העזרה כדי לקבל הסבר מקלוד.",
+    "copyCharacter": "העתק תו ללוח",
+    "copyToClipboard": "העתק ללוח",
+    "explainWithClaude": "קבל הסבר מקלוד",
+    "appears": "מופיע {{count}} פעמים",
+    "tip": "טיפ: תווים אלה מזוהים אוטומטית מטקסט השאלה כדי לעזור לך עם סימון מתמטי.",
+    "toggle": {
+      "show": "הצג מפת מתמטיקה",
+      "hide": "הסתר מפת מתמטיקה"
+    }
+  },
+  "mathCharacterDetector": {
+    "copied": "הועתק ללוח!"
+  },
+  "exportData": "ייצוא נתונים",
+  "importData": "יבוא נתונים",
+  "clearCache": "ניקוי מטמון",
+  "clearCacheDescription": "נקה נתונים שמורים במטמון כדי לרענן תוכן",
+  "clearCacheSuccess": "המטמון נוקה בהצלחה",
+  "clearCacheConfirm": "פעולה זו תנקה את כל נתוני הקורסים והשאלות השמורים במטמון. האם אתה בטוח?",
+  "clearCacheButton": "נקה מטמון מאגר הידע",
+  "resetSubmissions": "איפוס הגשות",
+  "confirmResetSubmissionsTitle": "אישור איפוס",
+  "confirmResetSubmissionsDescription": "האם אתה בטוח שברצונך לאפס את כל ההגשות לשאלה זו? פעולה זו אינה ניתנת לביטול.",
+  "reset": "איפוס",
+  "loadingSubmissions": "טוען את ההגשות שלך...",
+  "errorLoadingSubmissions": "שגיאה בטעינת ההגשות",
+  "noSubmissions": "עדיין אין הגשות לשאלה זו",
+  "attempt": "ניסיון",
+  "successRate": "אחוז הצלחה",
+  "yourSubmissions": "ההגשות שלך",
+  "correct": "נכון",
+  "incorrect": "שגוי",
+  "knowledgeScore": {
+    "title": "ציון ידע",
+    "score": "ציון",
+    "attempts": "ניסיונות",
+    "successRate": "אחוז הצלחה",
+    "description": "מבוסס על היסטוריית ההגשות, אחוז הצלחה ועקביות",
+    "yourProgress": "ההתקדמות שלך",
+    "excellent": "הבנה מעולה",
+    "good": "הבנה טובה",
+    "fair": "הבנה בינונית",
+    "poor": "דרוש שיפור",
+    "unknown": "לא נוסה"
+  },
+  "nextQuestion": {
+    "title": "השאלה הבאה",
+    "loading": "מחפש את השאלה הבאה...",
+    "refreshing": "מרענן המלצות...",
+    "errorMessage": "לא ניתן לקבל המלצה",
+    "noRecommendation": "אין שאלות זמינות",
+    "refresh": "רענן",
+    "refreshed": "רוענן!",
+    "reason": {
+      "nextInSequence": "השאלה הבאה בנתיב הלמידה שלך",
+      "prerequisiteNeeded": "השלם תחילה דרישת קדם זו",
+      "contextualMatch": "רלוונטי לנושא הנוכחי שלך",
+      "knowledgeGap": "מלא את פער הידע הזה",
+      "introductory": "נקודת התחלה טובה עבורך",
+      "default": "מומלץ עבורך"
+    },
+    "tooltip": {
+      "loading": "מחפש את השאלה הטובה ביותר עבורך...",
+      "refreshing": "מרענן המלצות עם התקדמות עדכנית...",
+      "error": "לא ניתן לקבל המלצה. אנא נסה שוב מאוחר יותר.",
+      "noRecommendation": "אין שאלות זמינות כרגע",
+      "noRecommendationNonLearning": "נווט לקטע למידה עבור המלצות",
+      "confidence": "רמת ביטחון: {{confidence}}%",
+      "updatedRecently": "עודכן לאחרונה",
+      "updatedMinutesAgo": "עודכן לפני {{minutes}} דקות"
+    },
+    "retry": "נסה שוב",
+    "browseQuestions": "עיין בשאלות",
+    "exploreContent": "חקור תוכן",
+    "aria": {
+      "hasRecommendation": "השאלה המומלצת הבאה: {{questionId}}, עמדה {{position}} מתוך {{total}}",
+      "noRecommendation": "אין המלצות זמינות - לחץ לעיון בשאלות"
+    },
+    "pool": {
+      "position": "שאלה {{current}} מתוך {{total}}",
+      "cycles": "מחזור {{count}}",
+      "getNext": {
+        "tooltip": "קבל השאלה הבאה ממאגר (Ctrl+N)",
+        "aria": "קבל השאלה הבאה ממאגר נוכחי, קיצור מקלדת Ctrl+N"
+      },
+      "refresh": {
+        "tooltip": "רענן מאגר שאלות עם שאלות חדשות (Ctrl+R)",
+        "aria": "רענן מאגר שאלות, קיצור מקלדת Ctrl+R"
+      }
+    },
+    "titleWithPosition": "שאלה {{position}} מתוך {{total}}",
+    "getDifferent": {
+      "tooltip": "קבל שאלה אחרת",
+      "aria": "קבל שאלה אחרת"
+    },
+    "nav": {
+      "title": "הבא",
+      "loading": "טוען",
+      "error": "שגיאה",
+      "retry": "נסה שוב",
+      "browse": "עיין",
+      "explore": "חקור",
+      "titleWithPosition": "{{position}}/{{total}}",
+      "tooltip": {
+        "loading": "מוצא השאלה הבאה...",
+        "error": "לא ניתן לקבל המלצה",
+        "hasRecommendation": "השאלה הבאה מוכנה",
+        "confidence": "{{confidence}}% התאמה",
+        "position": "{{current}} מתוך {{total}}"
+      }
+    }
+  },
+  "advancedFilter": {
+    "group": "קבוצה {{number}}",
+    "selectField": "בחר שדה",
+    "selectOperator": "בחר אופרטור",
+    "addCondition": "הוסף תנאי",
+    "addGroup": "הוסף קבוצה",
+    "delete": "מחק",
+    "enterValue": "הזן ערך...",
+    "noValueRequired": "אין צורך בערך",
+    "selectValues": "בחר ערכים...",
+    "search": "חפש...",
+    "operators": {
+      "equals": "שווה",
+      "not_equals": "לא שווה",
+      "contains": "מכיל",
+      "not_contains": "לא מכיל",
+      "starts_with": "מתחיל ב",
+      "ends_with": "נגמר ב",
+      "greater_than": "גדול מ",
+      "less_than": "קטן מ",
+      "greater_than_or_equal": "גדול או שווה ל",
+      "less_than_or_equal": "קטן או שווה ל",
+      "in": "נמצא ב",
+      "not_in": "לא נמצא ב",
+      "is_empty": "ריק",
+      "is_not_empty": "לא ריק",
+      "between": "בין",
+      "not_between": "לא בין"
+    },
+    "operatorDescriptions": {
+      "equals": "הוא",
+      "notEquals": "הוא לא",
+      "contains": "מכיל",
+      "notContains": "לא מכיל",
+      "startsWith": "מתחיל ב",
+      "endsWith": "נגמר ב",
+      "greaterThan": "גדול מ",
+      "greaterThanOrEqual": "גדול או שווה ל",
+      "lessThan": "קטן מ",
+      "lessThanOrEqual": "קטן או שווה ל",
+      "in": "הוא אחד מ",
+      "notIn": "הוא לא אחד מ",
+      "between": "הוא בין",
+      "notBetween": "הוא לא בין",
+      "isEmpty": "ריק",
+      "isNotEmpty": "לא ריק"
+    },
+    "booleanValues": {
+      "true": "כן",
+      "false": "לא"
+    },
+    "and": "וגם",
+    "or": "או",
+    "conditions": "תנאים:",
+    "removeCondition": "הסר תנאי זה",
+    "advancedFilters": "מסננים מתקדמים",
+    "clearAll": "נקה הכל",
+    "noFiltersApplied": "לא הוחלו מסננים. לחץ על \"הוסף קבוצה\" כדי להתחיל לסנן.",
+    "fixValidationErrors": "אנא תקן שגיאות אימות לפני החלת מסננים.",
+    "activeFilters_one": "מסנן {{count}} פעיל",
+    "activeFilters_other": "{{count}} מסננים פעילים",
+    "tryAgain": "נסה שוב"
+  },
+  "tryAgain": "נסה שוב",
+  "loadingYourData": "טוען את הנתונים שלך...",
+  "loadingMoreQuestions": "טוען שאלות נוספות...",
+  "noMoreQuestionsToLoad": "אין עוד שאלות לטעינה",
+  "workInProgress": {
+    "title": "בבנייה",
+    "defaultMessage": "תכונה זו נמצאת כעת בפיתוח ותהיה זמינה בקרוב. תודה על הסבלנות!",
+    "featureMessage": "התכונה {{feature}} נמצאת כעת בפיתוח ותהיה זמינה בקרוב. תודה על הסבלנות!",
+    "understood": "הבנתי"
+  },
+  "featureFlags": {
+    "title": "דגלי תכונה",
+    "description": "מצב נוכחי של כל דגלי התכונה באפליקציה. אלה נשלטים דרך משתני סביבה.",
+    "noFlags": "לא הוגדרו דגלי תכונה",
+    "devModeOnly": "מצב פיתוח בלבד",
+    "devModeInfo": "חלק זה מוצג רק במצב פיתוח. דגלי תכונה מוגדרים בקבצי .env ושולטים באילו תכונות מופעלות.",
+    "enabled": "מופעל",
+    "disabled": "מושבת",
+    "flagStatus": {
+      "on": "מופעל",
+      "off": "מושבת"
+    },
+    "flags": {
+      "questions": {
+        "name": "תכונת שאלות",
+        "description": "מאפשר את תכונת השאלות והתרגול"
+      },
+      "dataExportImport": {
+        "name": "ייצוא/ייבוא נתונים",
+        "description": "מאפשר ייצוא וייבוא של נתוני משתמש"
+      },
+      "customCourses": {
+        "name": "קורסים מותאמים אישית",
+        "description": "מאפשר יצירה וניהול של קורסי לימוד מותאמים אישית"
+      },
+      "authentication": {
+        "name": "אימות",
+        "description": "שולט בתצוגת אלמנטי ממשק המשתמש של התחברות, הרשמה והתנתקות. כאשר מושבת, ממשק האימות מוסתר ומסלולים מוגנים נגישים לכל המשתמשים."
+      },
+      "onboarding": {
+        "name": "תהליך היכרות",
+        "description": "שולט בתהליך ההיכרות עם המערכת. כאשר מושבת, משתמשים מדלגים על תהליך ההיכרות וכל ממשק המשתמש הקשור (מסלולים, קטע הגדרות, הפניות אוטומטיות) מוסתר."
+      }
+    }
+  },
+  "onboarding": {
+    "title": "ברוכים הבאים ללומינה",
+    "description": "המסע הלימודי המותאם אישית שלכם מתחיל כאן",
+    "steps": {
+      "welcome": "ברוכים הבאים",
+      "profile": "הגדרת פרופיל",
+      "concept": "הכרת המושגים",
+      "tutorial": "מדריך אינטראקטיבי",
+      "goals": "מטרות והעדפות",
+      "preview": "תצוגה מקדימה של המסלול",
+      "complete": "השלמה"
+    },
+    "welcome": {
+      "title": "ברוכים הבאים ללLumina",
+      "subtitle": "המסע הלימודי המותאם אישית שלכם מתחיל כאן",
+      "getStarted": "בואו נתחיל",
+      "feature1": {
+        "title": "מסלולי למידה אינטראקטיביים",
+        "description": "הדמיינו את מסע הלמידה שלכם עם מערכת BlockTree שלנו"
+      },
+      "feature2": {
+        "title": "חוויה מותאמת אישית",
+        "description": "תוכן מותאם על בסיס המטרות וסגנון הלמידה שלכם"
+      },
+      "feature3": {
+        "title": "מעקב אחר ההתקדמות",
+        "description": "ראו את ההתקדמות שלכם דרך מושגים מחוברים"
+      }
+    },
+    "profile": {
+      "title": "הגדירו את הפרופיל שלכם",
+      "subtitle": "ספרו לנו על הרקע האקדמי שלכם",
+      "university": "אוניברסיטה",
+      "selectInstitution": "בחרו את המוסד הלימודי שלכם",
+      "degree": "תכנית לימודים",
+      "selectDegree": "בחרו את התואר שלכם (אופציונלי)",
+      "noDegree": "אני לומד באופן עצמאי",
+      "addCourses": "הוסף את כל קורסי התואר למסלול הלמידה שלי",
+      "agreeTerms": "אני מסכים לתנאים וההגבלות",
+      "validation": {
+        "universityRequired": "אנא בחרו אוניברסיטה",
+        "termsRequired": "עליכם להסכים לתנאים וההגבלות"
+      }
+    },
+    "concept": {
+      "title": "הבנת BlockTree",
+      "subtitle": "למדו כיצד מערכת הלמידה החזותית שלנו עוזרת לכם לשלוט בכל נושא",
+      "progress": "התקדמות",
+      "concepts": "מושגים",
+      "nodes": {
+        "title": "צמתי למידה",
+        "description": "כל עיגול מייצג נושא או מושג שאתם יכולים ללמוד. לחצו כדי לחקור!"
+      },
+      "connections": {
+        "title": "דרישות קדם",
+        "description": "קווים מציגים אילו נושאים אתם צריכים ללמוד קודם לפני המעבר לאחרים."
+      },
+      "paths": {
+        "title": "מסלולי למידה",
+        "description": "עקבו אחר הנתיב המחובר מיסודות לנושאים מתקדמים במסע המותאם אישית שלכם."
+      },
+      "completion": {
+        "title": "כל הכבוד! אתם מבינים את BlockTree",
+        "description": "אתם מוכנים לנסות זאת בעצמכם במדריך האינטראקטיבי"
+      }
+    },
+    "tutorial": {
+      "title": "מדריך אינטראקטיבי",
+      "subtitle": "תרגלו שימוש ב-BlockTree עם המשימות המודרכות הללו",
+      "progress": "התקדמות",
+      "tasks": "משימות",
+      "task1": {
+        "title": "לחצו על צומת למידה",
+        "instruction": "נסו ללחוץ על הצומת \"משתנים\" כדי לבחור אותו.",
+        "hint": "חפשו את הצומת המסומן \"משתנים\" ולחצו עליו."
+      },
+      "task2": {
+        "title": "מצאו מסלול למידה",
+        "instruction": "לחצו על \"אובייקטים\" כדי לראות את הנתיב מיסודות למושגים מתקדמים.",
+        "hint": "לחצו על הצומת \"אובייקטים\" בתחתית כדי לראות איך מגיעים אליו מההתחלה."
+      },
+      "task3": {
+        "title": "חקרו דרישות קדם",
+        "instruction": "לחצו על \"מערכים\" כדי לראות מה אתם צריכים ללמוד קודם.",
+        "hint": "הצומת \"מערכים\" יראה לכם את דרישות הקדם שלו כשתלחצו עליו."
+      },
+      "completion": {
+        "title": "מעולה! שלטתם ביסודות",
+        "description": "אתם מוכנים להגדיר את מטרות הלמידה המותאמות אישית שלכם"
+      },
+      "needHint": "צריכים רמז?",
+      "attempt": "ניסיון"
+    },
+    "goals": {
+      "title": "התאימו אישית את הלמידה שלכם",
+      "subtitle": "ספרו לנו על המטרות וההעדפות שלכם כדי ליצור את חוויית הלמידה המושלמת",
+      "learningGoals": {
+        "title": "מהן מטרות הלמידה שלכם?",
+        "subtitle": "בחרו את כל הרלוונטיות כדי לעזור לנו להתאים אישית את החוויה שלכם",
+        "completeDegree": "השלמת דרישות התואר שלי",
+        "improveGrades": "שיפור הביצועים האקדמיים שלי",
+        "examPreparation": "הכנה לבחינות קרובות",
+        "researchSkills": "פיתוח כישורי מחקר וניתוח",
+        "practicalApplication": "יישום ידע בפרויקטים אמיתיים",
+        "personalGrowth": "צמיחה אישית וידע",
+        "careerChange": "שינוי קריירה או התקדמות",
+        "hobbyLearning": "למידה כתחביב או עניין",
+        "skillBuilding": "בניית כישורים ספציפיים",
+        "stayUpdated": "עדכון במגמות האחרונות"
+      },
+      "timeCommitment": {
+        "title": "כמה זמן אתם יכולים להקדיש?",
+        "subtitle": "זה עוזר לנו להמליץ על מסלולי למידה וקצב מתאימים",
+        "light": "קל",
+        "lightDescription": "1-2 שעות בשבוע",
+        "lightDetails": "מושלם ללמידה מזדמנת וחקירת נושאים חדשים",
+        "moderate": "בינוני",
+        "moderateDescription": "3-5 שעות בשבוע",
+        "moderateDetails": "איזון טוב להתקדמות יציבה תוך שמירה על התחייבויות אחרות",
+        "intensive": "אינטנסיבי",
+        "intensiveDescription": "6+ שעות בשבוע",
+        "intensiveDetails": "למידה מואצת לפיתוח כישורים ממוקד"
+      },
+      "difficulty": {
+        "title": "מהי רמת הקושי המועדפת עליכם?",
+        "subtitle": "נתאים את המורכבות ועומק התוכן בהתאם",
+        "beginner": "מתחיל",
+        "beginnerDescription": "התחלה מיסודות",
+        "beginnerDetails": "אני מעדיף להתחיל מהבסיס ולבנות בהדרגה",
+        "intermediate": "בינוני",
+        "intermediateDescription": "ידע רקע מסוים",
+        "intermediateDetails": "יש לי קצת ניסיון ואני רוצה למלא פערים תוך התקדמות",
+        "advanced": "מתקדם",
+        "advancedDescription": "אתגרו אותי עם נושאים מורכבים",
+        "advancedDetails": "אני רוצה להעמיק במושגים ויישומים מתקדמים"
+      },
+      "learningStyle": {
+        "title": "איך אתם מעדיפים ללמוד?",
+        "subtitle": "נתעדף תוכן שמתאים לסגנון הלמידה שלכם",
+        "visual": "חזותי",
+        "visualDescription": "דיאגרמות, תרשימים ועזרים חזותיים",
+        "visualDetails": "אני לומד הכי טוב עם ייצוגים חזותיים ודיאגרמות",
+        "reading": "קריאה/כתיבה",
+        "readingDescription": "למידה מבוססת טקסט ורישום הערות",
+        "readingDetails": "אני מעדיף חומרי קריאה ורישום הערות מפורטות",
+        "practice": "מעשי",
+        "practiceDescription": "תרגילים אינטראקטיביים ותרגול",
+        "practiceDetails": "אני לומד על ידי עשייה ותרגול עם דוגמאות אמיתיות",
+        "mixed": "מעורב",
+        "mixedDescription": "שילוב של גישות שונות",
+        "mixedDetails": "אני אוהב מגוון וגישות למידה שונות"
+      },
+      "summary": {
+        "title": "העדפות הלמידה שלכם",
+        "noPreferences": "עדיין לא נבחרו העדפות"
+      }
+    },
+    "preview": {
+      "title": "מסלול הלמידה המותאם אישית שלכם",
+      "subtitle": "על בסיס הפרופיל וההעדפות שלכם, הנה המסע הלימודי המומלץ שלכם",
+      "pathSummary": {
+        "hours": "שעות",
+        "modules": "מודולים",
+        "beginnerFriendly": "ידידותי למתחילים",
+        "intermediateLevel": "רמה בינונית",
+        "advancedTopics": "נושאים מתקדמים",
+        "mixedLevels": "רמות מעורבות",
+        "whatYouLearn": "מה תלמדו:",
+        "moreModules": "מודולים נוספים"
+      },
+      "interactiveDemo": {
+        "title": "מסלול הלמידה שלכם",
+        "subtitle": "לחצו על מודולים כדי לחקור",
+        "selected": "נבחר",
+        "clickToExplore": "לחצו על כל צומת כדי לראות איך מושגים מתחברים",
+        "recommendedStart": "התחלה מומלצת",
+        "available": "זמין"
+      },
+      "startingPoints": {
+        "title": "נקודות התחלה מומלצות",
+        "subtitle": "על בסיס ההעדפות שלכם, אנו מציעים להתחיל עם המודולים הללו",
+        "estimatedTime": "זמן משוער",
+        "minutes": "דקות",
+        "recommended": "מומלץ"
+      },
+      "actions": {
+        "exploreMore": "חקרו אפשרויות נוספות",
+        "startLearning": "התחילו את מסלול הלמידה הזה",
+        "pathAccepted": "המסלול אושר ✓",
+        "celebration": "🎉 בחירה מעולה! מסלול הלמידה שלכם מוכן להתחיל."
+      },
+      "errors": {
+        "title": "לא ניתן ליצור מסלול",
+        "description": "נתקלנו בבעיה ביצירת מסלול הלמידה שלכם. אנא נסו שוב.",
+        "tryAgain": "נסו שוב"
+      }
+    },
+    "completion": {
+      "title": "מזל טוב!",
+      "subtitle": "מסע הלמידה המותאם אישית שלכם מוכן להתחיל",
+      "description": "השלמתם בהצלחה את תהליך ההכרות",
+      "summary": {
+        "title": "הגדרת הלמידה שלכם",
+        "university": "אוניברסיטה",
+        "degree": "תואר",
+        "timeCommitment": "התחייבות זמן",
+        "difficultyLevel": "רמת קושי",
+        "learningStyle": "סגנון למידה",
+        "learningPath": "מסלול למידה"
+      },
+      "nextSteps": {
+        "title": "מה תרצו לעשות הלאה?",
+        "subtitle": "בחרו איך תרצו להתחיל את חוויית הלמידה שלכם",
+        "startLearning": {
+          "title": "התחילו ללמוד",
+          "description": "קפצו ישר למסלול הלמידה המותאם אישית שלכם והתחילו עם המודולים המומלצים"
+        },
+        "explore": {
+          "title": "חקרו את הפלטפורמה",
+          "description": "עשו סיור בכל התכונות הזמינות וגלו מה יש ללLumina להציע"
+        }
+      },
+      "helpResources": {
+        "title": "צריכים עזרה להתחיל?",
+        "gettingStarted": {
+          "title": "מדריך התחלה",
+          "description": "למדו איך לנווט ולהשתמש בכל התכונות",
+          "action": "צפו במדריך"
+        },
+        "videoTutorials": {
+          "title": "מדריכי וידאו",
+          "description": "צפו בהסברים צעד אחר צעד בווידאו",
+          "action": "צפו בסרטונים"
+        },
+        "community": {
+          "title": "תמיכת קהילה",
+          "description": "התחברו ללומדים אחרים וקבלו עזרה",
+          "action": "הצטרפו לקהילה"
+        },
+        "support": {
+          "title": "צרו קשר עם התמיכה",
+          "description": "קבלו עזרה ישירה מצוות התמיכה שלנו",
+          "action": "צרו קשר"
+        }
+      },
+      "actions": {
+        "startLearning": "🚀 נהדר! מפנים אתכם למסלול הלמידה שלכם...",
+        "explore": "🔍 מושלם! בואו נחקור מה יש ללLumina להציע..."
+      }
+    },
+    "navigation": {
+      "next": "הבא",
+      "back": "חזור",
+      "skip": "דלג",
+      "finish": "סיים",
+      "loading": "טוען...",
+      "nextLabel": "המשך לשלב הבא",
+      "backLabel": "חזור לשלב הקודם",
+      "skipLabel": "דלג על השלב הנוכחי",
+      "more": {
+        "label": "עוד",
+        "ariaLabel": "אפשרויות נוספות",
+        "menuAriaLabel": "תפריט אפשרויות נוספות"
+      },
+      "noItems": "אין פריטי ניווט",
+      "bottomNav": {
+        "ariaLabel": "ניווט תחתון"
+      }
+    },
+    "errors": {
+      "title": "משהו השתבש",
+      "description": "נתקלנו בבעיה עם השלב הזה. אתם יכולים לנסות שוב או לדלג כדי להמשיך.",
+      "technicalDetails": "פרטים טכניים",
+      "technicalDetailsLabel": "פרטי שגיאה לפתרון בעיות",
+      "retry": "נסו שוב",
+      "skip": "דלגו על השלב",
+      "retryDescription": "נסו לטעון מחדש את השלב הזה",
+      "skipDescription": "המשיכו לשלב הבא"
+    },
+    "accessibility": {
+      "skipToMain": "דלגו לתוכן הראשי",
+      "exitOnboarding": "צאו מתהליך ההכרות",
+      "keyboardShortcuts": "קיצורי מקלדת",
+      "stepProgress": "שלב {{current}} מתוך {{total}}: {{stepName}}",
+      "validationError": "שגיאת אימות",
+      "success": "הצלחה",
+      "loading": "טוען תוכן",
+      "required": "שדה חובה",
+      "optional": "שדה אופציונלי"
+    }
+  },
+  "saving": "שומר...",
+  "notAuthenticated": "עליך להיות מחובר כדי לעדכן את הפרופיל שלך",
+  "profileUpdatedSuccessfully": "הפרופיל עודכן בהצלחה!",
+  "failedToUpdateProfile": "נכשל בעדכון הפרופיל. נסה שוב.",
+  "services": {
+    "knowledgeBase": "בסיס ידע",
+    "authService": "אימות",
+    "userService": "פרופיל משתמש",
+    "feedbackService": "משוב",
+    "coursesService": "קורסים"
+  },
+  "errors": {
+    "serviceUnavailable": "תכונה זו זמנית לא זמינה. אנא נסה שוב מאוחר יותר.",
+    "featureUnavailable": "תכונה זמנית לא זמינה",
+    "affectedServices": "שירותים מושפעים",
+    "automaticRetry": "דף זה יתעדכן אוטומטית כאשר השירות יהיה זמין.",
+    "featureRequiresService": "תכונה זו אינה זמינה כרגע. שירותים מושפעים: {{services}}"
+  },
+  "rateLimit": {
+    "title": "הגבלת קצב הושגה",
+    "message": "יותר מדי בקשות ל-{{platform}}. אנא נסה שוב בעוד {{time}}.",
+    "messageLong": "הגעת להגבלת הקצב עבור בקשות API של {{platform}}. זו הגבלה זמנית למניעת שימוש לרעה.",
+    "tryAgainIn": "נסה שוב בעוד {{time}}",
+    "retryNow": "נסה שוב עכשיו",
+    "github": "GitHub",
+    "gitlab": "GitLab",
+    "checkingUpdates": "בדיקת עדכונים הושהתה עקב הגבלת קצב",
+    "autoRetry": "יתבצע ניסיון חוזר אוטומטי כשתפוג הגבלת הקצב",
+    "reduced": "הפחתת תדירות הבקשות כדי להישאר במגבלות"
+  },
+  "graphConfig": {
+    "configure": "הגדר גרף",
+    "title": "הגדרות גרף",
+    "description": "התאם אישית את המראה והפריסה של תרשים הקורס.",
+    "orientation": {
+      "label": "כיוון הגרף",
+      "description": "כיוון הזרימה של פריסת הגרף",
+      "ttb": "מלמעלה למטה",
+      "ltr": "משמאל לימין",
+      "rtl": "מימין לשמאל",
+      "btt": "מלמטה למעלה"
+    },
+    "showPrerequisites": {
+      "label": "הצג דרישות קדם",
+      "description": "הצג קשרי דרישות קדם בין בלוקים"
+    },
+    "nodeDimensions": "מימדי צומת",
+    "nodeWidth": {
+      "label": "רוחב צומת (פיקסלים)",
+      "description": "רוחב כל צומת בלוק בפיקסלים (100-500)"
+    },
+    "nodeHeight": {
+      "label": "גובה צומת (פיקסלים)",
+      "description": "גובה כל צומת בלוק בפיקסלים (50-300)"
+    },
+    "spacing": "מרווחים",
+    "horizontalSpacing": {
+      "label": "מרווח אופקי (פיקסלים)",
+      "description": "מרווח בין צמתים אופקית (20-300)"
+    },
+    "verticalSpacing": {
+      "label": "מרווח אנכי (פיקסלים)",
+      "description": "מרווח בין רמות הגרף אנכית (20-300)"
+    },
+    "performance": "ביצועים",
+    "maxNodesPerLevel": {
+      "label": "מספר צמתים מקסימלי ברמה",
+      "description": "מספר הצמתים המקסימלי להצגה בכל רמה בגרף (1-50)"
+    },
+    "lineStyles": "סגנונות קו",
+    "prerequisiteLineStyle": {
+      "label": "סגנון קו דרישות קדם",
+      "description": "סגנון חזותי לקשרי דרישות קדם"
+    },
+    "parentLineStyle": {
+      "label": "סגנון קו הורה-ילד",
+      "description": "סגנון חזותי לקשרי הורה-ילד"
+    },
+    "lineStyle": {
+      "straight": "ישר",
+      "dashed": "מקווקו",
+      "dotted": "מנוקד"
+    },
+    "reset": "אפס לברירת מחדל",
+    "cancel": "בטל",
+    "save": "שמור"
+  }
+}

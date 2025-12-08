@@ -1,0 +1,1786 @@
+{
+  "appName": "Lumina",
+  "auth": {
+    "loginToSetDegree": "Iniciar sesión para establecer como mi título",
+    "loginToEnroll": "Iniciar sesión para inscribirse",
+    "loginToComplete": "Iniciar sesión para marcar como completado",
+    "loginRequired": "Inicio de Sesión Rekerido",
+    "loginRequiredMessage": "Para acceder a esta página, necesitas estar conectado. Por favor, inicia sesión en tu cuenta o crea una nueva para continuar."
+  },
+  "home": "Inicio",
+  "universities": "Instituciones",
+  "faculties": "Facultades",
+  "courses": "Cursos",
+  "coursesDescription": "Descubre y explora los cursos disponibles para mejorar tu proceso de aprendizaje.",
+  "failedToLoadCourses": "Error al cargar los cursos. Por favor, inténtalo de nuevo.",
+  "noCoursesDescription": "No hay cursos disponibles en este momento. Vuelve más tarde o explora otro contenido.",
+  "noCoursesFound": "No se encontraron cursos para \"{{searchTerm}}\"",
+  "coursesFound": "Mostrando {{count}} de {{total}} cursos",
+  "comingSoon": "Próximamente",
+  "course": "Curso",
+  "continue": "Continuar",
+  "communityCourses": {
+    "title": "Cursos Comunitarios",
+    "description": "Agrega repositorios Git de GitHub o GitLab como cursos comunitarios.",
+    "addRepository": "Agregar Repositorio",
+    "gitProvider": "Proveedor Git",
+    "organization": "Organización",
+    "organizationPlaceholder": "ej: facebook, microsoft",
+    "repository": "Repositorio",
+    "repositoryPlaceholder": "ej: react, vscode",
+    "addCourse": "Agregar Curso",
+    "yourCourses": "Tus Cursos",
+    "noCourses": "Aún no hay cursos comunitarios",
+    "addFirstCourse": "Agrega tu primer repositorio Git para comenzar",
+    "enroll": "Inscribirse Ahora",
+    "unenroll": "Cancelar Inscripción",
+    "remove": "Eliminar",
+    "goToCoursePage": "Ir a la Página del Curso",
+    "errors": {
+      "organizationRequired": "El nombre de la organización es obligatorio",
+      "repositoryRequired": "El nombre del repositorio es obligatorio",
+      "addFailed": "Error al agregar el curso"
+    },
+    "suggested": {
+      "title": "Cursos Sugeridos",
+      "description": "Comienza con estos cursos curados de la comunidad Lumina.",
+      "badge": "Sugerido",
+      "addCourse": "Agregar a Mis Cursos",
+      "adding": "Agregando..."
+    }
+  },
+  "communityCoursePage": {
+    "notFound": "Curso No Encontrado",
+    "courseNotInList": "Este curso comunitario no está en tu lista.",
+    "addFromListPage": "Para ver este curso ({{platform}}/{{organization}}/{{repository}}), agrégalo primero desde la página de Cursos Comunitarios.",
+    "repositoryNotValid": "No se pudo validar este repositorio.",
+    "repositoryValidationFailed": "El repositorio {{platform}}/{{organization}}/{{repository}} no existe o no contiene un archivo lumina.json válido.",
+    "goToCommunityCourses": "Ir a Cursos Comunitarios",
+    "backToList": "Volver a Cursos Comunitarios",
+    "organization": "Organización",
+    "repository": "Repositorio",
+    "viewRepository": "Ver Repositorio",
+    "pullLatest": "Obtener Últimos Cambios",
+    "forcePull": "Forzar Actualización",
+    "pulling": "Obteniendo...",
+    "pullSuccess": "Cambios más recientes obtenidos exitosamente del repositorio",
+    "pullError": "Error al obtener los últimos cambios. Por favor, inténtalo de nuevo.",
+    "enroll": "Inscribirse Ahora",
+    "unenroll": "Cancelar Inscripción",
+    "courseContent": "Contenido del Curso",
+    "noBlocks": "No hay bloques de contenido disponibles para este curso.",
+    "missingBlockTitle": "[Título faltante]",
+    "noLuminaJson": "No se encontró el archivo lumina.json en este repositorio.",
+    "luminaJsonDescription": "Este repositorio no contiene un archivo lumina.json con información de estructura del curso.",
+    "commitInfo": "Commit",
+    "commitDetails": "Detalles del Commit",
+    "commitSha": "SHA del Commit",
+    "fetchedAt": "Obtenido el",
+    "viewCommit": "Ver Commit",
+    "loading": "Cargando",
+    "checkingCourse": "Verificando disponibilidad del curso...",
+    "validatingRepository": "Validando repositorio y obteniendo datos del curso",
+    "syncError": "Error al sincronizar el curso. Por favor, inténtalo más tarde."
+  },
+  "communityCourseSync": {
+    "alreadyExists": "Este curso ya está en tu biblioteca",
+    "addedSuccessfully": "Curso agregado exitosamente a tu biblioteca",
+    "notFound": "Este repositorio no existe o no contiene un archivo lumina.json válido",
+    "invalidRepository": "Información del repositorio inválida",
+    "fetchFailed": "Error al validar el repositorio",
+    "unexpectedError": "Ocurrió un error inesperado"
+  },
+  "questions": "Preguntas",
+  "viewQuestions": "Ver Preguntas",
+  "learnWithAI": "Aprende con IA",
+  "filters": "Filtros",
+  "clearFilters": "Limpiar todo",
+  "search": "Buscar",
+  "searchQuestions": "Buscar preguntas...",
+  "searchCourses": "Buscar cursos e instituciones...",
+  "clearSearch": "Limpiar búsqueda",
+  "tryDifferentSearch": "Prueba con un término de búsqueda diferente o limpia tu búsqueda para ver todos los cursos.",
+  "modules": "Módulos",
+  "questionTypes": "Tipos de Preguntas",
+  "options": "Opciones",
+  "excludePartQuestions": "Excluir preguntas parciales",
+  "selectField": "Seleccionar campo...",
+  "questionsFilters": {
+    "filters": "Filtros",
+    "clearAll": "Limpiar todo",
+    "activeFilters": "Filtros activos",
+    "filtersAppliedMessage": "{{count}} filtro(s) aplicados. Haz clic para gestionar filtros.",
+    "activeFiltersSummary": "{{count}} filtro(s) activos",
+    "showFilters": "Mostrar Filtros",
+    "hideFilters": "Ocultar filtros",
+    "addCondition": "Agregar condición",
+    "addGroup": "Agregar grupo",
+    "removeCondition": "Quitar condición",
+    "removeGroup": "Quitar grupo",
+    "and": "Y",
+    "or": "O",
+    "selectField": "Seleccionar campo...",
+    "selectOperator": "Seleccionar operador...",
+    "enterValue": "Ingresar valor...",
+    "apply": "Aplicar",
+    "cancel": "Cancelar",
+    "modules": "Módulos",
+    "courses": "Cursos",
+    "questionTypes": "Tipos de preguntas",
+    "options": "Opciones",
+    "excludePartQuestions": "Excluir preguntas parciales",
+    "excludePartQuestionsDescription": "Ocultar preguntas que son parte de otras",
+    "noItemsFound": "No se encontraron {{type}} que coincidan con \"{{searchTerm}}\"",
+    "clearAllFilters": "Limpiar todos los filtros",
+    "advancedFiltersActive": "Filtros avanzados activos",
+    "filtersActive": "Filtros activos",
+    "modulesSelected": "{{count}} módulos",
+    "coursesSelected": "{{count}} cursos",
+    "typesSelected": "{{count}} tipos",
+    "fields": {
+      "text": "Texto de la pregunta",
+      "id": "ID de pregunta",
+      "hasParts": "Preguntas con múltiples partes"
+    },
+    "placeholders": {
+      "text": "Buscar en el texto de la pregunta...",
+      "modules": "Seleccionar módulos...",
+      "courses": "Seleccionar cursos...",
+      "types": "Seleccionar tipos de preguntas...",
+      "id": "Ingresar ID de la pregunta..."
+    },
+    "types": {
+      "selection": "Selección",
+      "numeric": "Numérico",
+      "text": "Texto"
+    },
+    "operators": {
+      "equals": "es igual a",
+      "notEquals": "no es igual a",
+      "contains": "contiene",
+      "notContains": "no contiene",
+      "startsWith": "comienza con",
+      "endsWith": "termina con",
+      "in": "es uno de",
+      "notIn": "no es uno de",
+      "isEmpty": "está vacío",
+      "isNotEmpty": "no está vacío"
+    }
+  },
+  "mobileFilters": {
+    "title": "Filtrar Preguntas",
+    "activeFilters": "Filtros Activos",
+    "removeFilter": "Quitar filtro {{filter}}",
+    "expandAll": "Expandir Todo",
+    "collapseAll": "Contraer Todo",
+    "subjects": "Materias",
+    "difficulty": "Nivel de Dificultad",
+    "question-type": "Tipo de Pregunta",
+    "modules": "Módulos de Aprendizaje",
+    "options": {
+      "mathematics": "Matemáticas",
+      "physics": "Física",
+      "chemistry": "Química",
+      "biology": "Biología",
+      "computer-science": "Ciencias de la Computación",
+      "beginner": "Principiante",
+      "intermediate": "Intermedio",
+      "advanced": "Avanzado",
+      "expert": "Experto",
+      "multiple-choice": "Opción Múltiple",
+      "true-false": "Verdadero/Falso",
+      "short-answer": "Respuesta Corta",
+      "essay": "Ensayo",
+      "algebra": "Álgebra",
+      "calculus": "Cálculo",
+      "geometry": "Geometría",
+      "statistics": "Estadística",
+      "discrete-math": "Matemática Discreta"
+    }
+  },
+  "noFiltersApplied": "No se aplicaron filtros",
+  "filterResults": "Filtrar resultados",
+  "searchResults": "Resultados de búsqueda",
+  "questionsFound": "Preguntas encontradas",
+  "searchFor": "Buscar por",
+  "inBuilding": "En construcción",
+  "login": "Iniciar Sesión",
+  "loginRegister": "Iniciar Sesión/Registrarse",
+  "register": "Registrarse",
+  "back": "Atrás",
+  "backToCourse": "Volver a {{courseName}}",
+  "backToCourses": "Volver a cursos",
+  "logout": "Cerrar Sesión",
+  "logout.signingOut": "Cerrando sesión...",
+  "logout.clearingData": "Limpiando sus datos de forma segura",
+  "logout.complete": "Ha cerrado sesión",
+  "logout.thankYou": "¡Gracias por usar nuestra aplicación!",
+  "logout.backToLogin": "Volver al inicio de sesión",
+  "logout.redirecting": "Redirigiendo a la página de inicio de sesión...",
+  "logout.sessionExpired": "Sesión expirada",
+  "logout.sessionExpiredExplanation": "Por su seguridad, lo desconectamos automáticamente cuando su sesión expira. Por favor, elija una opción para continuar.",
+  "contact": "Contacto",
+  "searchUniversities": "Buscar universidades",
+  "searchDegrees": "Buscar títulos",
+  "addAllDegreeCourses": "Agregar todos los cursos del título",
+  "advancedOptions": "Opciones avanzadas",
+  "iAgreeToTerms": "Acepto los términos",
+  "mustAgreeToTerms": "Debes aceptar los términos",
+  "selectInstitution": "Seleccionar institución",
+  "institution": "Institución",
+  "selectDegree": "Seleccionar título",
+  "iAgree": "Estoy de acuerdo",
+  "finish": "Finalizar",
+  "degrees": "Títulos",
+  "degreesCount": "{{count}} títulos disponibles",
+  "available": "Disponible",
+  "facultyOf": "Facultad de",
+  "selectDegreeToViewDetails": "Selecciona un título para ver detalles",
+  "university": "Universidad",
+  "faculty": "Facultad",
+  "selectUniversity": "Selecciona una universidad",
+  "selectFaculty": "Selecciona una facultad",
+  "selectUniversityFirst": "Selecciona una universidad primero",
+  "noDegreesAvailable": "No hay títulos disponibles",
+  "noCourses": "Sin cursos",
+  "close": "Cerrar",
+  "notAvailable": "No disponible",
+  "loading": "Cargando...",
+  "loadingCourseTree": "Cargando árbol de curso...",
+  "errorText": "Error",
+  "errorLoadingDegrees": "Error al cargar títulos",
+  "contactUsTitle": "Contáctanos",
+  "contactUsPrompt": "Para cualquier pregunta, llama al {{phone}}.",
+  "courseNotFoundTitle": "Curso no encontrado",
+  "courseNotFoundDescription": "El curso que buscas no existe o ha sido movido.",
+  "browseUniversities": "Explorar universidades",
+  "withdraw": "Retirar",
+  "enroll": "Inscribirse",
+  "settings": "Configuración",
+  "settingsDescription": "Gestiona tu cuenta y preferencias",
+  "personalInformation": "Información Personal",
+  "personalInfoDescription": "Actualiza la información básica de tu cuenta",
+  "academicInfoDescription": "Detalles de tu programa académico actual",
+  "dataManagement": "Gestión de Datos",
+  "dataManagementDescription": "Exporta o importa tus datos de aprendizaje",
+  "appearance": "Apariencia",
+  "language": "Idioma",
+  "languagePreferenceDescription": "Elige tu idioma preferido para la interfaz",
+  "fontFamily": "Tipo de Letra",
+  "fontPreferenceDescription": "Elige tu tipo de letra preferido para mayor comodidad de lectura",
+  "fontPreferenceUpdated": "Preferencia de tipo de letra actualizada con éxito",
+  "failedToUpdateFontPreference": "Error al actualizar la preferencia de tipo de letra",
+  "shuffleQuestions": "Mezclar Opciones de Pregunta",
+  "shuffleQuestionsDescription": "Aleatorizar el orden de las opciones de respuesta en preguntas de opción múltiple",
+  "devMode": "Modo de Desarrollador",
+  "devModeDescription": "Habilitar herramientas adicionales para desarrolladores y características de depuración",
+  "devModeEnabled": "Modo de desarrollador activado",
+  "devModeDisabled": "Modo de desarrollador desactivado",
+  "devModeUpdated": "Modo de desarrollador actualizado con éxito",
+  "failedToUpdateDevMode": "Error al actualizar la configuración del modo de desarrollador",
+  "shuffleQuestionsEnabled": "Mezcla activada",
+  "shuffleQuestionsDisabled": "Mezcla desactivada",
+  "toggleShuffleQuestions": "Alternar mezcla de preguntas",
+  "shuffleQuestionsUpdated": "Configuración de mezcla de preguntas actualizada con éxito",
+  "failedToUpdateShuffleQuestions": "Error al actualizar la configuración de mezcla de preguntas",
+  "preview": "Vista Previa",
+  "previewHeading": "El veloz murciélago hindú comía feliz cardillo y kiwi",
+  "previewBody": "Así se verá el texto regular con el tipo de letra seleccionado.",
+  "previewSmall": "Ejemplo de texto pequeño para verificar la legibilidad.",
+  "onboardingQuickStart": "Configuración Rápida",
+  "onboardingQuickStartDescription": "Reconfigura tu viaje de aprendizaje con nuestro proceso de configuración guiado.",
+  "name": "Nombre",
+  "save": "Guardar",
+  "academicInformation": "Información Académica",
+  "noAcademicInfo": "Sin información académica",
+  "noDataAvailable": "No hay datos disponibles",
+  "pageNotFoundTitle": "Página no encontrada",
+  "pageNotFoundDescription": "La página que solicitó no existe. Verifique la URL o vuelva al inicio.",
+  "email": "Correo electrónico",
+  "firstName": "Nombre",
+  "lastName": "Apellido",
+  "nameHelperText": "Por favor, ingrese su nombre solo en letras inglesas",
+  "lastLogin": "Último Inicio de Sesión",
+  "password": "Contraseña",
+  "invalidEmail": "Email inválido",
+  "onlyEnglishLettersAndSpaces": "Solo letras inglesas y espacios",
+  "passwordRequired": "Contraseña requerida",
+  "emailRequired": "Email requerido",
+  "emailInvalid": "Email inválido",
+  "passwordTooShortValidation": "Contraseña muy corta",
+  "passwordTooLong": "Contraseña muy larga",
+  "firstNameRequired": "Nombre requerido",
+  "firstNameTooLong": "Nombre muy largo",
+  "lastNameRequired": "Apellido requerido",
+  "lastNameTooLong": "Apellido muy largo",
+  "termsRequired": "Términos requeridos",
+  "passwordTooShortLogin": "Contraseña muy corta para iniciar sesión",
+  "submit": "Enviar",
+  "yes": "Sí",
+  "no": "No",
+  "answer": {
+    "yes": "Sí",
+    "no": "No",
+    "true": "Verdadero",
+    "false": "Falso"
+  },
+  "markNotAnswer": "No es esta respuesta",
+  "previous": "Anterior",
+  "next": "Siguiente",
+  "lost": "Perdido",
+  "physics": "Física",
+  "loginFailed": "Inicio de sesión fallido",
+  "viteReact": "Vite + React",
+  "countIs": "el conteo es {{count}}",
+  "editHomeAndSave": "Edite src/pages/Home.tsx y guarde para probar HMR",
+  "projectUsesReactVite": "Este proyecto usa React con Vite",
+  "clickViteLogoToLearnMore": "Haga clic en el logo de Vite para aprender más",
+  "homeHeroTitle": "Bienvenido a Lumina",
+  "homeHeroSubtitle": "Descubre tu ruta de aprendizaje personalizada",
+  "getStarted": "Comenzar",
+  "learnMore": "Saber más",
+  "welcomeBack": "Bienvenido de nuevo",
+  "signInToContinue": "Inicie sesión para continuar su viaje de aprendizaje",
+  "dontHaveAccount": "¿No tiene una cuenta?",
+  "signUp": "Registrarse",
+  "forgotPassword": "¿Olvidó su contraseña?",
+  "resetPassword": "Restablecer Contraseña",
+  "enterEmail": "Ingrese su correo electrónico",
+  "enterFirstName": "Ingrese su nombre",
+  "enterLastName": "Ingrese su apellido",
+  "enterPassword": "Ingrese su contraseña",
+  "signIn": "Iniciar Sesión",
+  "signingIn": "Iniciando sesión...",
+  "signingOut": "Cerrando sesión...",
+  "signInWithEmail": "Iniciar sesión con correo electrónico",
+  "orContinueWith": "O continuar con",
+  "authenticating": "Autenticando...",
+  "pleaseWaitWhileWeSignYouIn": "Por favor, espere mientras lo conectamos",
+  "authenticationFailed": "Autenticación fallida",
+  "authenticationSuccessful": "Autenticación exitosa",
+  "redirectingToLogin": "Redirigiendo al inicio de sesión",
+  "redirectingToApplication": "Redirigiendo a la aplicación",
+  "confirmLogout": "¿Está seguro de que desea cerrar sesión?",
+  "loggingOut": "Cerrando sesión...",
+  "cancel": "Cancelar",
+  "createAccount": "Crear Cuenta",
+  "joinUsToday": "Únase hoy y comience su viaje de aprendizaje",
+  "registrationError": "Error de Registro",
+  "goToLogin": "Ir al Inicio de Sesión",
+  "creatingAccount": "Creando cuenta...",
+  "joinOurCommunity": "Únase a nuestra comunidad y comience su viaje de aprendizaje",
+  "alreadyHaveAccount": "¿Ya tiene una cuenta?",
+  "confirmPassword": "Confirmar Contraseña",
+  "agreeToTerms": "Acepto los",
+  "termsOfService": "Términos de Servicio",
+  "tos": {
+    "title": "Términos de Servicio",
+    "lastUpdated": "Última actualización: {{date}}",
+    "sections": {
+      "acceptance": {
+        "title": "1. Aceptación de los Términos",
+        "content": "Al acceder y usar Lumina, aceptas y acuerdas estar sujeto a estos Términos de Servicio y nuestra Política de Privacidad. Si no estás de acuerdo con estos términos, por favor no utilices este servicio."
+      },
+      "description": {
+        "title": "2. Descripción del Servicio",
+        "content": "Lumina es una plataforma educativa que proporciona rutas de aprendizaje personalizadas, preguntas interactivas y seguimiento del progreso para materias académicas. Utilizamos inteligencia artificial para mejorar tu experiencia de aprendizaje."
+      },
+      "eligibility": {
+        "title": "3. Elegibilidad del Usuario",
+        "content": "Debes tener al menos 13 años para usar Lumina. Si eres menor de 18 años, debes tener permiso de un padre o tutor. Al usar nuestro servicio, confirmas que cumples con estos requisitos de edad."
+      },
+      "account": {
+        "title": "4. Cuentas de Usuario",
+        "content": "Eres responsable de mantener la confidencialidad de las credenciales de tu cuenta y de todas las actividades que ocurran bajo tu cuenta. Acuerdas notificarnos inmediatamente de cualquier uso no autorizado de tu cuenta."
+      },
+      "usage": {
+        "title": "5. Uso Aceptable",
+        "content": "Acuerdas usar Lumina solo para propósitos educativos legales. No puedes usar nuestro servicio para violar leyes, infringir derechos de otros, distribuir contenido malicioso o interferir con el funcionamiento de la plataforma."
+      },
+      "content": {
+        "title": "6. Contenido y Propiedad Intelectual",
+        "content": "Todo el contenido educativo, preguntas y materiales en Lumina están protegidos por leyes de propiedad intelectual. Puedes usar este contenido solo para propósitos educativos personales. Cualquier redistribución o uso comercial está prohibido sin permiso por escrito."
+      },
+      "userContent": {
+        "title": "7. Contenido Generado por el Usuario",
+        "content": "Cualquier contenido que envíes, incluyendo respuestas, comentarios o envíos, se convierte en parte de tu registro educativo. Mantienes la propiedad de tu contenido original pero nos otorgas una licencia para usarlo para la mejora de la plataforma y análisis."
+      },
+      "privacy": {
+        "title": "8. Privacidad y Protección de Datos",
+        "content": "Tu privacidad es importante para nosotros. Por favor revisa nuestra Política de Privacidad para entender cómo recopilamos, usamos y protegemos tu información personal y datos educativos."
+      },
+      "fees": {
+        "title": "9. Tarifas y Pago",
+        "content": "El acceso básico a Lumina puede ser gratuito, pero las características premium pueden requerir pago. Todas las tarifas se divulgan claramente antes de la compra. Las políticas de reembolso varían según el tipo de suscripción y se comunicarán claramente."
+      },
+      "termination": {
+        "title": "10. Terminación de Cuenta",
+        "content": "Cualquiera de las partes puede terminar tu cuenta en cualquier momento. Nos reservamos el derecho de suspender o terminar cuentas que violen estos términos. Al terminar, tu acceso al servicio cesará."
+      },
+      "disclaimers": {
+        "title": "11. Exención de Responsabilidades",
+        "content": "Lumina se proporciona 'tal como está' sin garantías de ningún tipo. No garantizamos que el servicio sea ininterrumpido, libre de errores, o que todo el contenido educativo sea completamente preciso."
+      },
+      "limitation": {
+        "title": "12. Limitación de Responsabilidad",
+        "content": "En la medida máxima permitida por la ley, Lumina y sus operadores no serán responsables de ningún daño indirecto, incidental, especial o consecuencial que surja de tu uso del servicio."
+      },
+      "changes": {
+        "title": "13. Cambios en los Términos",
+        "content": "Podemos actualizar estos Términos de Servicio de vez en cuando. Te notificaremos de cambios significativos por correo electrónico o notificaciones de la plataforma. Tu uso continuado constituye aceptación de los términos actualizados."
+      },
+      "contact": {
+        "title": "14. Información de Contacto",
+        "content": "Si tienes preguntas sobre estos Términos de Servicio, por favor contáctanos a través de nuestros canales de soporte o servicio al cliente. Aspiramos a responder a todas las consultas prontamente."
+      }
+    }
+  },
+  "and": "y",
+  "privacyPolicy": "Política de Privacidad",
+  "privacy": {
+    "title": "Política de Privacidad",
+    "lastUpdated": "Última actualización: {{date}}",
+    "sections": {
+      "introduction": {
+        "title": "1. Introducción",
+        "content": "En Lumina, estamos comprometidos a proteger tu privacidad e información personal. Esta Política de Privacidad explica cómo recopilamos, usamos, divulgamos y protegemos tu información cuando usas nuestra plataforma educativa. Por favor lee esta política cuidadosamente para entender nuestras prácticas."
+      },
+      "informationCollected": {
+        "title": "2. Información que Recopilamos",
+        "content": "Recopilamos información que nos proporcionas directamente, como cuando creas una cuenta, completas tu perfil, respondes preguntas o nos contactas. Esto incluye tu nombre, dirección de correo electrónico, información educativa, progreso de aprendizaje y cualquier contenido que envíes. También recopilamos automáticamente cierta información sobre tu dispositivo y cómo interactúas con nuestra plataforma."
+      },
+      "howWeUse": {
+        "title": "3. Cómo Usamos tu Información",
+        "content": "Usamos tu información para proporcionar y mejorar nuestros servicios educativos, personalizar tu experiencia de aprendizaje, rastrear tu progreso, proporcionar recomendaciones, comunicarnos contigo y asegurar la seguridad de la plataforma. También podemos usar datos agregados y no identificables para investigación y análisis para mejorar nuestros servicios."
+      },
+      "informationSharing": {
+        "title": "4. Compartir y Divulgación de Información",
+        "content": "No vendemos, intercambiamos o alquilamos tu información personal a terceros. Podemos compartir tu información con proveedores de servicios que nos ayudan a operar nuestra plataforma, cuando sea requerido por ley, o para proteger nuestros derechos. Cualquier proveedor de servicios tercero está contractualmente obligado a proteger tu información."
+      },
+      "dataStorage": {
+        "title": "5. Almacenamiento de Datos y Seguridad",
+        "content": "Implementamos medidas técnicas y organizacionales apropiadas para proteger tu información personal contra acceso no autorizado, alteración, divulgación o destrucción. Tus datos se almacenan en servidores seguros con encriptación y controles de acceso. Sin embargo, ningún método de transmisión por internet es 100% seguro."
+      },
+      "dataRetention": {
+        "title": "6. Retención de Datos",
+        "content": "Retenemos tu información personal durante el tiempo necesario para proporcionar nuestros servicios, cumplir con obligaciones legales, resolver disputas y hacer cumplir nuestros acuerdos. Puedes solicitar la eliminación de tu cuenta y datos asociados en cualquier momento, sujeto a requisitos legales."
+      },
+      "userRights": {
+        "title": "7. Tus Derechos y Opciones",
+        "content": "Tienes el derecho de acceder, actualizar, corregir o eliminar tu información personal. También puedes optar por no recibir ciertas comunicaciones y controlar cómo usamos tu información para recomendaciones. Contáctanos para ejercer estos derechos o si tienes preguntas sobre tus datos."
+      },
+      "cookies": {
+        "title": "8. Cookies y Tecnologías de Seguimiento",
+        "content": "Usamos cookies y tecnologías de seguimiento similares para mejorar tu experiencia, analizar patrones de uso y proporcionar contenido personalizado. Puedes controlar la configuración de cookies a través de las preferencias de tu navegador. Algunas funciones pueden no funcionar correctamente si deshabilitas las cookies."
+      },
+      "childrensPrivacy": {
+        "title": "9. Privacidad de Niños",
+        "content": "Nuestro servicio no está dirigido a niños menores de 13 años. No recopilamos conscientemente información personal de niños menores de 13. Si eres padre o tutor y crees que tu hijo nos ha proporcionado información personal, por favor contáctanos inmediatamente."
+      },
+      "internationalTransfers": {
+        "title": "10. Transferencias Internacionales de Datos",
+        "content": "Si accedes a nuestro servicio desde fuera del país donde se ubican nuestros servidores, tu información puede ser transferida a través de fronteras internacionales. Aseguramos que existan las salvaguardas apropiadas para proteger tu información durante dichas transferencias."
+      },
+      "thirdPartyLinks": {
+        "title": "11. Enlaces y Servicios de Terceros",
+        "content": "Nuestra plataforma puede contener enlaces a sitios web o servicios de terceros. No somos responsables de las prácticas de privacidad de estos terceros. Te animamos a revisar las políticas de privacidad de cualquier sitio de terceros que visites."
+      },
+      "changes": {
+        "title": "12. Cambios a Esta Política de Privacidad",
+        "content": "Podemos actualizar esta Política de Privacidad de vez en cuando para reflejar cambios en nuestras prácticas o requisitos legales. Te notificaremos de cambios significativos por correo electrónico o notificaciones de la plataforma. Tu uso continuado de nuestro servicio constituye aceptación de la política actualizada."
+      },
+      "contact": {
+        "title": "13. Contáctanos",
+        "content": "Si tienes preguntas, inquietudes o solicitudes sobre esta Política de Privacidad o nuestras prácticas de datos, por favor contáctanos a través de nuestros canales de soporte. Estamos comprometidos a abordar tus preocupaciones de privacidad de manera rápida y completa."
+      },
+      "consent": {
+        "title": "14. Tu Consentimiento",
+        "content": "Al usar nuestra plataforma, consientes la recopilación, uso y divulgación de tu información como se describe en esta Política de Privacidad. Si no estás de acuerdo con nuestras prácticas, por favor no uses nuestro servicio."
+      }
+    }
+  },
+  "passwordTooShort": "La contraseña debe tener al menos 6 caracteres",
+  "passwordsDoNotMatch": "Las contraseñas no coinciden",
+  "degree": {
+    "label": "Título",
+    "noCourses": "No hay cursos disponibles para este título",
+    "coursesCount": "Cursos del Título ({{count}})",
+    "loading": "Cargando...",
+    "error": "Error al cargar título"
+  },
+  "advancedSection": "Avanzado",
+  "myJourney": {
+    "title": "Mi Viaje"
+  },
+  "navigation": {
+    "home": "Inicio",
+    "degrees": "Títulos",
+    "faculties": "Facultades",
+    "questions": "Preguntas",
+    "profile": "Iniciar Sesión",
+    "settings": "Configuración"
+  },
+  "myDegree": "Mi Título",
+  "myDegree.set": "Establecer como Mi Título",
+  "myDegree.remove": "Eliminar como Mi Título",
+  "prerequisiteCompletion": {
+    "title": "¿Marcar Requisitos Previos como Completados?",
+    "description": "Está a punto de marcar \"{{courseName}}\" como completado. ¿Le gustaría también marcar todos sus cursos de requisitos previos como completados?",
+    "prerequisitesList": "Requisitos Previos",
+    "cancel": "Cancelar",
+    "markOnlyThis": "Solo Este Curso",
+    "markWithPrerequisites": "Marcar Todos los Requisitos Previos"
+  },
+  "about": "Acerca de",
+  "aboutTitle": "Acerca de Lumina",
+  "aboutMissionTitle": "Nuestra Misión",
+  "aboutMissionDescription": "Lumina está dedicada a ayudar a los estudiantes a navegar su trayectoria académica proporcionando información completa sobre universidades, facultades, títulos y cursos. Nuestro objetivo es hacer que la planificación educativa sea accesible y transparente.",
+  "aboutFeaturesTitle": "Características Principales",
+  "aboutFeature1": "Explorar universidades y sus facultades",
+  "aboutFeature2": "Descubrir títulos y ofertas de cursos",
+  "aboutFeature3": "Planificar su trayectoria académica con nuestras herramientas interactivas",
+  "aboutFeature4": "Acceder a información detallada sobre cursos y módulos",
+  "aboutContactTitle": "Contáctenos",
+  "aboutContactDescription": "¿Tiene preguntas o necesita apoyo? Estamos aquí para ayudarle a aprovechar al máximo su viaje educativo.",
+  "support": "Soporte",
+  "supportTitle": "Soporte",
+  "contactUs": "Contáctenos",
+  "supportContactDescription": "Si tiene alguna pregunta o necesita ayuda, no dude en comunicarse con nuestro equipo de soporte.",
+  "faqTitle": "Preguntas Frecuentes",
+  "faqDescription": "Consulte nuestra sección de preguntas frecuentes para obtener respuestas a consultas comunes.",
+  "tree": {
+    "searchPlaceholder": "Buscar módulos...",
+    "searchAriaLabel": "Buscar nodos del árbol",
+    "centerButton": "Centrar"
+  },
+  "viewMode": {
+    "treeView": "Vista de Árbol",
+    "listView": "Vista de Lista"
+  },
+  "progress": {
+    "notStarted": "Sin Empezar",
+    "inProgress": "{{progress}}% Completado",
+    "completed": "Completado"
+  },
+  "goToCourse": "Ir al Curso",
+  "goToModule": "Ir al Módulo",
+  "prerequisites": "Prerrequisitos",
+  "noPrerequisites": "No se requieren prerrequisitos",
+  "zoom": {
+    "zoomIn": "Acercar",
+    "zoomOut": "Alejar",
+    "zoomOutAriaLabel": "Alejar a vista completa",
+    "backToModule": "Volver a {{moduleName}}",
+    "overview": "Resumen"
+  },
+  "linkNode": {
+    "externalCourse": "Curso Externo",
+    "syncFailed": "Error al sincronizar el curso",
+    "navigationFailed": "Error al abrir el curso",
+    "syncing": "Sincronizando curso..."
+  },
+  "highlightMode": {
+    "label": "Modo de Resaltado",
+    "treeDisplaySettings": "Configuración de visualización del árbol",
+    "none": "Ninguno",
+    "prerequisites": "Requisitos Previos Directos",
+    "prerequisites-recursive": "Todos los Requisitos Previos",
+    "postrequisites": "Requisitos Posteriores Directos",
+    "postrequisites-recursive": "Todos los Requisitos Posteriores",
+    "maxNodesPerLevel": "Máximo de Nodos por Nivel",
+    "maxNodesPerColumn": "Máximo de Nodos por Columna",
+    "maxNodesPerRow": "Máximo de Nodos por Fila",
+    "nodes": "nodos",
+    "groups": {
+      "prerequisites": "Requisitos Previos",
+      "postrequisites": "Requisitos Posteriores"
+    }
+  },
+  "noDegreesFound": "No se encontraron títulos que coincidan con su búsqueda",
+  "markAsComplete": "Marcar como Completado",
+  "completed": "Completado",
+  "inProgress": "En Progreso",
+  "enrolledOn": "Inscrito el",
+  "myCourses": {
+    "title": "Mis Cursos",
+    "subtitle": "Cursos en los que está inscrito actualmente",
+    "noCourses": "Aún no está inscrito en ningún curso.",
+    "learningProgress": "Progreso de Aprendizaje",
+    "totalCourses": "Total de Cursos",
+    "inProgress": "En Progreso",
+    "completed": "Completados",
+    "all": "Todos los Cursos",
+    "overallProgress": "Progreso General",
+    "viewCourse": "Ver Curso",
+    "getStartedWithCourses": "Comience explorando nuestro catálogo de cursos",
+    "browseCourses": "Explorar Cursos"
+  },
+  "moduleDetails": "Detalles del módulo para {{moduleName}}",
+  "moduleDialogDescription": "La información y los detalles del módulo se mostrarán aquí.",
+  "noSubModules": "Este módulo no tiene sub-módulos.",
+  "learningResourcesTitle": "Recursos de Aprendizaje",
+  "learningResourcesDescription": "Envíe un recurso de aprendizaje para ser procesado por nuestro sistema de IA. Agradecemos su contribución para ayudar a mejorar nuestra plataforma.",
+  "resourceUrlLabel": "URL del Recurso",
+  "resourceUrlPlaceholder": "https://ejemplo.com/recurso",
+  "resourceDescriptionPlaceholder": "Agregar detalles adicionales (opcional)",
+  "submitResource": "Enviar Recurso",
+  "resourceUrlRequired": "La URL del recurso es obligatoria",
+  "resourceUrlInvalid": "Por favor, ingrese una URL válida que comience con http:// o https://",
+  "learningResourceEmailSubject": "Nueva Presentación de Recurso de Aprendizaje",
+  "learningResourceEmailBody": "Hola,\n\nQuiero presentar el siguiente recurso de aprendizaje para su revisión:\n\n{{resourceUrl}}\n\n{{description}}\n\nGracias por su tiempo.\n\nSaludos cordiales",
+  "learningResources": "Recursos de Aprendizaje",
+  "errorLoadingResources": "Error al cargar recursos",
+  "noLearningResources": "No hay recursos de aprendizaje disponibles",
+  "videoResource": "Video",
+  "resource": "Recurso",
+  "relevanceScore": "Puntuación de Relevancia",
+  "viewResource": "Ver Recurso",
+  "submitting": "Enviando...",
+  "submissionFailed": "Envío fallido",
+  "courseQuestions": "Preguntas del Curso",
+  "moduleQuestions": "Preguntas del Módulo",
+  "questionsCount": "{{count}} preguntas encontradas",
+  "noQuestionsFound": "No se encontraron preguntas para este curso.",
+  "textAnswer": {
+    "required": "Por favor, ingrese una respuesta antes de enviar.",
+    "placeholder": "Escriba su respuesta aquí..."
+  },
+  "numberAnswer": {
+    "placeholder": "Ingrese un número"
+  },
+  "unitAnswer": {
+    "placeholder": "Ingrese un valor con unidad"
+  },
+  "claudeTextAnswer": {
+    "title": "Trabajar con Claude en esta pregunta",
+    "description": "Para esta pregunta de respuesta abierta, trabajará con Claude AI para explorar la respuesta. Después de trabajar juntos, simplemente indíquenos si respondió correctamente.",
+    "instruction": "Haga clic en el botón \"IA, por favor enséñeme\" a continuación para comenzar",
+    "question": "Después de trabajar con Claude, ¿su enfoque fue correcto?",
+    "correct": "✓ Sí, respondí correctamente",
+    "incorrect": "✗ No, necesité ayuda",
+    "correctFeedback": "¡Excelente trabajo! 🎉",
+    "incorrectFeedback": "No se preocupe, aprender es un proceso. 📚"
+  },
+  "claudeRedirect": {
+    "title": "¿Necesita ayuda para comprender esta pregunta?",
+    "description": "Obtenga asistencia de IA para entender la pregunta, su respuesta y aprender el enfoque correcto.",
+    "button": "Obtener ayuda de Claude AI",
+    "learnButton": "Aprender con Claude",
+    "helpTitle": "¿Necesita ayuda para entender?",
+    "helpDescription": "Obtenga asistencia personalizada de IA para comprender esta pregunta y mejorar su aprendizaje."
+  },
+  "wrongAnswer": "Esta respuesta podría ser incorrecta. ¿Le gustaría ayuda para entender por qué?",
+  "answerExplanation": "Explicación de la respuesta",
+  "needHelp": "¿Necesita orientación?",
+  "answerSubmitted": "¡Respuesta enviada con éxito!",
+  "submissionSuccessful": "¡Envío completado correctamente!",
+  "correctAnswer": "¡Respuesta correcta!",
+  "incorrectAnswer": "Respuesta incorrecta.",
+  "showCorrectAnswer": "Mostrar la solución correcta",
+  "selectAnswer": {
+    "required": "Por favor, seleccione una respuesta antes de enviar."
+  },
+  "yourAnswer": "Su respuesta:",
+  "question": "Pregunta",
+  "brainstorm": {
+    "title": "Analizar este problema juntos",
+    "description": "Explorar el enfoque con IA sin revelar la solución final.",
+    "button": "IA, ayúdeme a comprender"
+  },
+  "questionParts": "Partes de la pregunta",
+  "part": "Parte",
+  "partNumber": "Parte {{number}}",
+  "multiPart": "Pregunta con múltiples partes",
+  "multiPartQuestion": "Esta pregunta consta de {{count}} partes según se describe arriba.",
+  "answeredParts": "Partes respondidas",
+  "partPlaceholder": "Esta es una pregunta con múltiples partes. Cada parte debe responderse de forma independiente.",
+  "voidQuestion": "Esta es una pregunta integral que requiere una respuesta detallada por escrito. Utilice la asistencia de IA a continuación para guiar su aprendizaje.",
+  "submission": {
+    "stats": "Your Submission History",
+    "totalAttempts": "Total Attempts",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "successRate": "Success Rate",
+    "lastSubmitted": "Last submitted",
+    "noSubmissions": "No submissions yet",
+    "attemptNumber": "Attempt {{number}}",
+    "submittedAt": "Submitted at",
+    "yourPerformance": "Your Performance",
+    "practiceMore": "Practice more to improve your score!",
+    "wellDone": "Well done! Keep practicing.",
+    "perfect": "Perfect! You've mastered this question.",
+    "recentSubmissions": "Recent Submissions",
+    "viewAllSubmissions": "View All Submissions",
+    "submissionHistory": "Submission History"
+  },
+  "questionList": {
+    "submissionStats": "Submission Statistics",
+    "questionsAttempted": "Questions Attempted",
+    "questionsNotAttempted": "Questions Not Attempted",
+    "overallSuccessRate": "Overall Success Rate",
+    "totalSubmissions": "Total Submissions",
+    "correctAnswers": "Correct Answers",
+    "incorrectAnswers": "Incorrect Answers",
+    "lastAttempt": "Last attempt",
+    "attempts": "{{count}} attempts",
+    "successRate": "{{rate}}% success",
+    "answeredCorrectly": "Answered correctly",
+    "answeredIncorrectly": "Last answer was incorrect",
+    "notAttempted": "Not attempted yet",
+    "loadingSubmissions": "Loading submission history...",
+    "loadingData": "Loading data...",
+    "empty": "No questions available",
+    "totalQuestions": "Total Questions",
+    "withFeedback": "With Feedback",
+    "liked": "Liked",
+    "disliked": "Disliked",
+    "loadingFeedback": "Loading feedback..."
+  },
+  "questionModules": {
+    "title": "Relevant Modules",
+    "singleModule": "Relevant Module",
+    "viewModule": "View Module",
+    "compact": "Show {{count}} modules",
+    "singleCompact": "1 module"
+  },
+  "performanceIndicator": {
+    "yourPerformance": "Your Performance",
+    "successRate": "{{rate}}% success rate",
+    "totalAttempts": "{{count}} attempts",
+    "recentSubmissions": "Recent submissions",
+    "attemptNumber": "Attempt #{{number}}",
+    "showingRecent": "Showing {{count}} of {{total}} attempts",
+    "ariaLabel": "{{rate}}% success rate from {{attempts}} attempts",
+    "excellentMessage": "Excellent! You've mastered this question.",
+    "goodMessage": "Good job! You understand this topic well.",
+    "fairMessage": "Keep practicing to improve your understanding.",
+    "poorMessage": "Don't give up! Practice makes perfect."
+  },
+  "error": {
+    "loadingQuestions": "Error loading questions.",
+    "courseQuestions": "Could not load course questions.",
+    "moduleQuestions": "Could not load module questions.",
+    "invalidPart": "Error: Invalid question part",
+    "missingPartId": "Error: Missing part identifier",
+    "missingQuestionText": "Error: Missing question text",
+    "invalidOptions": "Error: Invalid answer options",
+    "noOptions": "Error: No answer options available",
+    "invalidParts": "Error: Invalid question parts",
+    "partRenderError": "Error: Unable to render question part",
+    "partsRenderError": "Error: Unable to render question parts",
+    "inputRenderError": "Error: Unable to render input",
+    "imageRenderError": "Error: Unable to render image",
+    "renderingError": "Error: Unable to render question part",
+    "componentError": "Question Component Error",
+    "componentErrorMessage": "An unexpected error occurred while rendering this question. Please try refreshing the page or contact support if the problem persists.",
+    "auth": {
+      "invalidCredentials": "Email o contraseña inválidos. Por favor verifica tus credenciales e intenta de nuevo.",
+      "userNotFound": "Usuario no encontrado. Por favor verifica tu dirección de email.",
+      "registrationFailed": "Registro fallido. Por favor intenta de nuevo.",
+      "userExists": "Ya existe una cuenta con este email. Por favor intenta iniciar sesión, o usa una dirección de email diferente.",
+      "authenticationRequired": "Autenticación requerida. Por favor inicia sesión.",
+      "invalidToken": "Tu sesión ha expirado. Por favor inicia sesión de nuevo.",
+      "loginFailed": "Inicio de sesión fallido. Por favor intenta de nuevo.",
+      "validationFailed": "Por favor verifica tu información e intenta de nuevo.",
+      "weakPassword": "La contraseña es muy débil. Por favor usa al menos 8 caracteres con una mezcla de letras, números y símbolos.",
+      "invalidEmail": "Por favor ingresa una dirección de email válida.",
+      "networkError": "Error de red. Por favor verifica tu conexión a internet e intenta de nuevo.",
+      "serverError": "Error del servidor. Por favor intenta más tarde.",
+      "serviceUnavailable": "El servicio no está disponible temporalmente. Por favor intenta más tarde.",
+      "timeout": "La solicitud expiró. Por favor intenta de nuevo."
+    },
+    "somethingWentWrong": "Something went wrong. Please try refreshing the page.",
+    "404": {
+      "title": "Página No Encontrada",
+      "description": "La página que buscas no existe o ha sido movida.",
+      "helpText": "Si crees que esto es un error, por favor contacta al soporte."
+    },
+    "403": {
+      "title": "Acceso Denegado",
+      "description": "No tienes permiso para acceder a esta página."
+    },
+    "500": {
+      "title": "Error del Servidor",
+      "description": "Ocurrió un error inesperado en nuestros servidores. Por favor, inténtalo más tarde."
+    },
+    "generic": {
+      "title": "Algo Salió Mal",
+      "description": "Ocurrió un error inesperado. Por favor, inténtalo de nuevo."
+    },
+    "goHome": "Ir a la Página Principal",
+    "goBack": "Volver",
+    "connectionFailed": "Conexión Fallida",
+    "networkMessage": "Por favor, verifica tu conexión a internet e inténtalo de nuevo.",
+    "loadingFailed": "Error al Cargar la Pregunta",
+    "generalMessage": "Algo salió mal al cargar la pregunta."
+  },
+  "passwordComplexity": "Password must contain at least one lowercase letter, one uppercase letter, and one number.",
+  "passwordStrength": {
+    "label": "Fortaleza de contraseña",
+    "tooWeak": "Muy débil",
+    "weak": "Débil",
+    "medium": "Media",
+    "strong": "Fuerte"
+  },
+  "verifyOtp": "Verify OTP",
+  "otpSentTo": "An OTP has been sent to",
+  "enterVerificationCode": "Enter Verification Code",
+  "resetPasswordDescription": "Enter your email address below and we'll send you a link to reset your password.",
+  "newPassword": "New Password",
+  "useADifferentEmail": "Use a different email",
+  "resetPasswordRequestFailed": "Failed to send password reset email. Please try again.",
+  "backToLogin": "Back to Login",
+  "enterNewPassword": "Enter new password",
+  "confirmNewPassword": "Confirm new password",
+  "passwordResetSuccess": "Password Reset Successful",
+  "passwordResetSuccessMessage": "Your password has been successfully reset. You can now log in with your new password.",
+  "feedback": {
+    "like": "Like",
+    "dislike": "Dislike",
+    "questionFeedback": "Question feedback",
+    "positive": "positive",
+    "difficultyRating": "Difficulty rating",
+    "difficulty": {
+      "label": "Difficulty",
+      "veryEasy": "Very Easy",
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard",
+      "veryHard": "Very Hard"
+    },
+    "relevanceRating": "Relevance rating",
+    "relevance": {
+      "label": "Relevance",
+      "notRelevant": "Not Relevant",
+      "slightlyRelevant": "Slightly Relevant",
+      "moderatelyRelevant": "Moderately Relevant",
+      "veryRelevant": "Very Relevant",
+      "extremelyRelevant": "Extremely Relevant",
+      "moduleContext": "Module",
+      "feedbackLabel": "Additional feedback",
+      "feedbackPlaceholder": "Why do you think this question is or isn't relevant to this module?",
+      "explanation": "Rate how relevant this question is to the specific module"
+    },
+    "comprehensive": {
+      "title": "Question Feedback",
+      "subtitle": "Help improve this question",
+      "likeSection": "Overall Rating",
+      "difficultySection": "Difficulty Level",
+      "relevanceSection": "Module Relevance",
+      "submit": "Submit Feedback",
+      "readyToSubmit": "Ready to submit",
+      "helpText": "Your feedback helps improve the learning experience for everyone"
+    },
+    "summary": {
+      "title": "Feedback Summary",
+      "needsReview": "Needs Review",
+      "likeRatio": "Like Ratio",
+      "avgDifficulty": "Avg Difficulty",
+      "avgRelevance": "Avg Relevance",
+      "totalVotes": "votes",
+      "ratings": "ratings",
+      "likeBreakdown": "Like/Dislike Breakdown",
+      "difficultyDistribution": "Difficulty Distribution",
+      "relevanceDistribution": "Relevance Distribution",
+      "insights": "Insights",
+      "highlyLiked": "This question is highly liked by users",
+      "easyQuestion": "This is considered an easy question",
+      "challengingQuestion": "This is a challenging question",
+      "highlyRelevant": "This question is highly relevant to the module"
+    }
+  },
+  "mathCharacterMap": {
+    "title": "Mathematical Characters in this Question",
+    "description": "Click any character to copy it to your clipboard, or click the help icon to get an explanation from Claude.",
+    "copyCharacter": "Copy character to clipboard",
+    "copyToClipboard": "Copy to clipboard",
+    "explainWithClaude": "Get explanation from Claude",
+    "appears": "Appears {{count}} times",
+    "tip": "Tip: These characters are automatically detected from the question text to help you with mathematical notation.",
+    "toggle": {
+      "show": "Show math map",
+      "hide": "Hide math map"
+    }
+  },
+  "mathCharacterDetector": {
+    "copied": "Copied to clipboard!"
+  },
+  "exportData": "Export Data",
+  "importData": "Import Data",
+  "clearCache": "Limpiar Caché",
+  "clearCacheDescription": "Limpiar datos almacenados en caché para actualizar el contenido",
+  "clearCacheSuccess": "Caché limpiado exitosamente",
+  "clearCacheConfirm": "Esto limpiará todos los datos de cursos y preguntas almacenados en caché. ¿Estás seguro?",
+  "clearCacheButton": "Limpiar Caché de Base de Conocimiento",
+  "resetSubmissions": "Reset Submissions",
+  "confirmResetSubmissionsTitle": "Confirm Reset",
+  "confirmResetSubmissionsDescription": "Are you sure you want to reset all submissions for this question? This action cannot be undone.",
+  "reset": "Reset",
+  "loadingSubmissions": "Loading your submissions...",
+  "errorLoadingSubmissions": "Error loading submissions",
+  "noSubmissions": "No submissions yet for this question",
+  "attempt": "Attempt",
+  "successRate": "Success Rate",
+  "yourSubmissions": "Your Submissions",
+  "correct": "Correct",
+  "incorrect": "Incorrect",
+  "allPartsRequired": "All parts of the question are required to be answered.",
+  "knowledgeScore": {
+    "title": "Knowledge Score",
+    "score": "Score",
+    "attempts": "Attempts",
+    "successRate": "Success Rate",
+    "description": "Based on your submission history, success rate, and consistency",
+    "yourProgress": "Your Progress",
+    "excellent": "Excellent understanding",
+    "good": "Good understanding",
+    "fair": "Fair understanding",
+    "poor": "Needs improvement",
+    "unknown": "Not attempted"
+  },
+  "nextQuestion": {
+    "title": "Next Question",
+    "loading": "Finding next question...",
+    "refreshing": "Refreshing recommendations...",
+    "errorMessage": "Unable to get recommendation",
+    "noRecommendation": "No questions available",
+    "refresh": "Refresh",
+    "refreshed": "Refreshed!",
+    "reason": {
+      "nextInSequence": "Next question in your learning path",
+      "prerequisiteNeeded": "Complete this prerequisite first",
+      "contextualMatch": "Relevant to your current topic",
+      "knowledgeGap": "Fill this knowledge gap",
+      "introductory": "Good starting point for you",
+      "default": "Recommended for you"
+    },
+    "tooltip": {
+      "loading": "Finding the best question for you...",
+      "refreshing": "Refreshing recommendations with latest progress...",
+      "error": "Unable to get recommendation. Please try again later.",
+      "noRecommendation": "No questions available at this time",
+      "noRecommendationNonLearning": "Navigate to a learning section for recommendations",
+      "confidence": "Confidence: {{confidence}}%",
+      "updatedRecently": "Updated recently",
+      "updatedMinutesAgo": "Updated {{minutes}}m ago"
+    },
+    "retry": "Try Again",
+    "browseQuestions": "Browse Questions",
+    "exploreContent": "Explore Content",
+    "aria": {
+      "hasRecommendation": "Next recommended question: {{questionId}}, position {{position}} of {{total}}",
+      "noRecommendation": "No recommendations available - click to browse questions"
+    },
+    "pool": {
+      "position": "Question {{current}} of {{total}}",
+      "cycles": "Cycle {{count}}",
+      "getNext": {
+        "tooltip": "Get next question from pool (Ctrl+N)",
+        "aria": "Get next question from current pool, keyboard shortcut Ctrl+N"
+      },
+      "refresh": {
+        "tooltip": "Refresh question pool with new questions (Ctrl+R)",
+        "aria": "Refresh question pool, keyboard shortcut Ctrl+R"
+      }
+    },
+    "titleWithPosition": "Question {{position}} of {{total}}",
+    "getDifferent": {
+      "tooltip": "Get a different question",
+      "aria": "Get a different question"
+    },
+    "nav": {
+      "title": "Siguiente",
+      "loading": "Cargando",
+      "error": "Error",
+      "retry": "Reintentar",
+      "browse": "Explorar",
+      "explore": "Explorar",
+      "titleWithPosition": "{{position}}/{{total}}",
+      "tooltip": {
+        "loading": "Buscando siguiente pregunta...",
+        "error": "No se pudo obtener recomendación",
+        "hasRecommendation": "Siguiente pregunta lista",
+        "confidence": "{{confidence}}% coincidencia",
+        "position": "{{current}} de {{total}}"
+      },
+      "aria": {
+        "hasRecommendation": "Siguiente pregunta disponible: {{questionId}}, posición {{position}} de {{total}}",
+        "noRecommendation": "Sin recomendaciones - toca para explorar preguntas"
+      }
+    },
+    "fallback": {
+      "noQuestions": {
+        "title": "No Questions Available",
+        "description": "There are currently no questions available for recommendation. You can browse questions manually or check back later."
+      },
+      "noProgress": {
+        "title": "Get Started",
+        "description": "Complete a few questions to unlock personalized recommendations based on your learning progress."
+      },
+      "noContext": {
+        "title": "Join a Learning Path",
+        "description": "Navigate to a course or module to get contextual question recommendations tailored to your studies."
+      },
+      "serviceError": {
+        "title": "Service Temporarily Unavailable",
+        "description": "The recommendation service is experiencing issues. You can browse questions manually while we resolve this."
+      },
+      "default": {
+        "title": "Browse Questions",
+        "description": "Explore available questions and start your learning journey."
+      },
+      "badges": {
+        "no-questions": "No Content",
+        "no-progress": "Get Started",
+        "no-context": "Join Course",
+        "service-error": "Service Issue"
+      },
+      "context": {
+        "title": "Current Status",
+        "learningContext": "In learning context",
+        "hasProgress": "Has progress data",
+        "currentPage": "Current page"
+      },
+      "help": {
+        "title": "Need Help?",
+        "description": "Contact support if you continue experiencing issues with recommendations."
+      },
+      "actions": {
+        "browseQuestions": "Browse All Questions",
+        "exploreCourses": "Explore Courses",
+        "startWithBasics": "Start with Basics",
+        "takePlacementTest": "Take Assessment",
+        "joinCourse": "Join a Course",
+        "browseBySubject": "Browse by Subject",
+        "browseManually": "Browse Manually",
+        "refresh": "Refresh Page"
+      }
+    },
+    "lastUpdated": {
+      "justNow": "Just now",
+      "minutesAgo": "{{minutes}}m ago",
+      "hoursAgo": "{{hours}}h ago"
+    },
+    "error": {
+      "showHelp": "Why is this happening?",
+      "technicalDetails": "Technical details",
+      "timestamp": "Occurred at",
+      "errorType": "Error type",
+      "retryable": "This issue can be resolved by trying again",
+      "expectedResolution": "Expected resolution",
+      "actions": {
+        "retry": "Try Again",
+        "refresh": "Refresh Page",
+        "checkConnection": "Check Connection",
+        "tryLater": "Try Later",
+        "contactSupport": "Contact Support",
+        "login": "Sign In",
+        "browseCourses": "Browse Courses",
+        "browseQuestions": "Browse Questions",
+        "exploreOtherModules": "Explore Other Modules",
+        "startWithBasics": "Start with Basics",
+        "viewProgress": "View Progress",
+        "browseManually": "Browse Manually",
+        "reportIssue": "Report Issue"
+      },
+      "network": {
+        "userMessage": "Connection issue - recommendations temporarily unavailable",
+        "contextualHelp": "This usually happens when your internet connection is unstable or our servers are temporarily unreachable. The issue typically resolves itself within a few minutes.",
+        "expectedResolution": "Connection should restore automatically within 1-2 minutes"
+      },
+      "serviceUnavailable": {
+        "userMessage": "Recommendation service is temporarily down",
+        "contextualHelp": "Our recommendation system is undergoing maintenance or experiencing high traffic. You can still browse questions manually while we work to restore the service.",
+        "expectedResolution": "Service should be restored within 15-30 minutes"
+      },
+      "authentication": {
+        "authRequired": {
+          "userMessage": "Sign in required for personalized recommendations",
+          "contextualHelp": "Personalized question recommendations require you to be signed in so we can analyze your learning progress and suggest the most appropriate next steps."
+        },
+        "authExpired": {
+          "userMessage": "Your session has expired - please sign in again",
+          "contextualHelp": "For security, we automatically sign you out after a period of inactivity. Please sign in again to continue receiving personalized recommendations."
+        }
+      },
+      "noQuestions": {
+        "nonLearning": {
+          "userMessage": "Navigate to a course or module for personalized recommendations",
+          "contextualHelp": "Question recommendations work best when you're actively learning. Visit a specific course or module to get suggestions tailored to that content."
+        },
+        "learning": {
+          "userMessage": "No more questions available in this section",
+          "contextualHelp": "You've completed all available questions in this area! Consider exploring related modules or moving to the next section of your learning path."
+        }
+      },
+      "insufficientProgress": {
+        "userMessage": "Complete a few questions first to get personalized recommendations",
+        "contextualHelp": "Our recommendation system learns from your progress. Answer a few questions to help us understand your knowledge level and provide better suggestions."
+      },
+      "engine": {
+        "userMessage": "Recommendation system temporarily unavailable",
+        "contextualHelp": "Our AI recommendation engine is experiencing technical difficulties. You can still browse and answer questions manually while we resolve this issue.",
+        "expectedResolution": "System should be restored within 10-15 minutes"
+      },
+      "timeout": {
+        "userMessage": "Request timed out - please try again",
+        "contextualHelp": "The recommendation request took too long to complete. This might be due to network congestion or high server load.",
+        "expectedResolution": "Retry should work immediately if connection is stable"
+      },
+      "unknown": {
+        "userMessage": "Something went wrong - please try again",
+        "contextualHelp": "An unexpected error occurred while generating your recommendation. This is usually temporary and resolves with a retry.",
+        "expectedResolution": "Issue should resolve with a page refresh or retry"
+      },
+      "panelTitle": "Recommendation Issue",
+      "criticalNotice": "Critical System Issue",
+      "criticalDescription": "This error may affect other parts of the application. Please contact support if the issue persists.",
+      "helpfulTips": "Helpful Tips",
+      "tip1": "Try refreshing the page if the error persists",
+      "tip2": "Check your internet connection",
+      "tip3": "Browse questions manually while we resolve this issue"
+    }
+  },
+  "onboarding": {
+    "title": "Welcome to Lumina",
+    "description": "Set up your personalized learning experience in a few guided steps.",
+    "exit": "Exit onboarding",
+    "steps": {
+      "welcome": "Welcome",
+      "profile": "Profile Setup",
+      "concept": "Concept Introduction",
+      "tutorial": "Interactive Tutorial",
+      "goals": "Goals & Preferences",
+      "preview": "Path Preview",
+      "complete": "Complete"
+    },
+    "welcome": {
+      "title": "Welcome to Lumina",
+      "subtitle": "Your personalized learning journey starts here",
+      "getStarted": "Get Started",
+      "loading": "Loading...",
+      "timeEstimate": "This setup will take about 5 minutes",
+      "features": {
+        "blocktree": {
+          "title": "BlockTree Visualization",
+          "description": "Explore learning paths with our interactive tree system that shows connections between concepts"
+        },
+        "personalized": {
+          "title": "Personalized Learning",
+          "description": "AI-powered recommendations tailored to your background, goals, and learning style"
+        },
+        "progress": {
+          "title": "Progress Tracking",
+          "description": "Monitor your learning journey with detailed analytics and achievement recognition"
+        }
+      }
+    },
+    "profile": {
+      "title": "Set Up Your Profile",
+      "subtitle": "Tell us about your academic background",
+      "university": "University",
+      "selectInstitution": "Seleccionar institución",
+      "degree": "Degree Program",
+      "selectDegree": "Select your degree (optional)",
+      "noDegree": "I'm learning independently",
+      "addCourses": "Add all degree courses to my learning path",
+      "agreeTerms": "I agree to the terms and conditions",
+      "universityDescription": "Select your university to personalize your learning experience with relevant content",
+      "degreeDescription": "Choose your degree program to get curriculum-specific learning paths (optional)",
+      "addAllCoursesDescription": "Automatically include all courses from your degree program in your learning path",
+      "termsDescription": "Required to create your personalized learning experience and start your journey",
+      "noDegreeTitle": "No degree selected?",
+      "noDegreeMessage": "No worries! We'll create a general learning path based on your university and interests.",
+      "validation": {
+        "universityRequired": "Please select a university",
+        "termsRequired": "You must agree to the terms and conditions"
+      },
+      "universitiesLoadError": "Failed to load universities. Please try again.",
+      "degreesLoadError": "Failed to load degrees. Please try again."
+    },
+    "concept": {
+      "title": "Understanding BlockTree",
+      "subtitle": "Learn how our visual learning system helps you master any subject",
+      "progress": "Progress",
+      "concepts": "concepts",
+      "nodes": {
+        "title": "Learning Nodes",
+        "description": "Each circle represents a topic or concept you can learn. Click to explore!"
+      },
+      "connections": {
+        "title": "Prerequisites",
+        "description": "Lines show which topics you need to learn first before advancing to others."
+      },
+      "paths": {
+        "title": "Learning Paths",
+        "description": "Follow the connected path from basics to advanced topics in your personalized journey."
+      },
+      "completion": {
+        "title": "Great job! You understand BlockTree",
+        "description": "You're ready to try it yourself in the interactive tutorial"
+      }
+    },
+    "tutorial": {
+      "title": "Tutorial Interactivo",
+      "subtitle": "Practica usando BlockTree con estas tareas guiadas",
+      "progress": "Progreso",
+      "tasks": "tareas",
+      "tasksTitle": "Tareas",
+      "ofTasks": "de",
+      "loading": "Cargando tutorial interactivo...",
+      "loadingTutorial": "Cargando tutorial...",
+      "interactiveLearningPath": "Ruta de Aprendizaje Interactiva",
+      "selected": "Seleccionado",
+      "practiceArea": {
+        "title": "Área de Práctica del Tutorial",
+        "icon": "🎯 Área de Práctica",
+        "instruction": "Prueba las acciones descritas en el tutorial"
+      },
+      "completeTask": "Completar Tarea",
+      "task1": {
+        "title": "Haz clic en un Nodo de Aprendizaje",
+        "instruction": "Trata de hacer clic en el nodo \"Variables\" para seleccionarlo.",
+        "hint": "Busca el nodo etiquetado \"Variables\" y haz clic en él."
+      },
+      "task2": {
+        "title": "Encuentra una Ruta de Aprendizaje",
+        "instruction": "Haz clic en \"Objetos\" para ver la ruta desde básicos hasta conceptos avanzados.",
+        "hint": "Haz clic en el nodo \"Objetos\" en la parte inferior para ver cómo llegar desde el principio."
+      },
+      "task3": {
+        "title": "Explora Prerrequisitos",
+        "instruction": "Haz clic en \"Arrays\" para ver qué necesitas aprender primero.",
+        "hint": "El nodo \"Arrays\" te mostrará sus prerrequisitos cuando hagas clic en él."
+      },
+      "completion": {
+        "title": "¡Excelente! Has dominado lo básico",
+        "description": "Estás listo para configurar tus objetivos de aprendizaje personalizados"
+      },
+      "needHint": "¿Necesitas una pista?",
+      "attempt": "Intento"
+    },
+    "goals": {
+      "title": "Personalize Your Learning",
+      "subtitle": "Tell us about your goals and preferences to create the perfect learning experience",
+      "learningGoals": {
+        "title": "What are your learning goals?",
+        "subtitle": "Select all that apply to help us personalize your experience",
+        "completeDegree": "Complete my degree requirements",
+        "improveGrades": "Improve my academic performance",
+        "examPreparation": "Prepare for upcoming exams",
+        "researchSkills": "Develop research and analysis skills",
+        "practicalApplication": "Apply knowledge to real projects",
+        "personalGrowth": "Personal knowledge and growth",
+        "careerChange": "Career change or advancement",
+        "hobbyLearning": "Learn as a hobby or interest",
+        "skillBuilding": "Build specific skills",
+        "stayUpdated": "Stay updated with latest trends"
+      },
+      "timeCommitment": {
+        "title": "How much time can you commit?",
+        "subtitle": "This helps us recommend appropriate learning paths and pacing",
+        "light": "Light",
+        "lightDescription": "1-2 hours per week",
+        "lightDetails": "Perfect for casual learning and exploring new topics",
+        "moderate": "Moderate",
+        "moderateDescription": "3-5 hours per week",
+        "moderateDetails": "Good balance for steady progress while maintaining other commitments",
+        "intensive": "Intensive",
+        "intensiveDescription": "6+ hours per week",
+        "intensiveDetails": "Accelerated learning for focused skill development"
+      },
+      "difficulty": {
+        "title": "What's your preferred difficulty level?",
+        "subtitle": "We'll adjust the complexity and depth of content accordingly",
+        "beginner": "Beginner",
+        "beginnerDescription": "Start with fundamentals",
+        "beginnerDetails": "I prefer to start from the basics and build up gradually",
+        "intermediate": "Intermediate",
+        "intermediateDescription": "Some background knowledge",
+        "intermediateDetails": "I have some experience and want to fill gaps while advancing",
+        "advanced": "Advanced",
+        "advancedDescription": "Challenge me with complex topics",
+        "advancedDetails": "I want to dive deep into advanced concepts and applications"
+      },
+      "learningStyle": {
+        "title": "How do you prefer to learn?",
+        "subtitle": "We'll prioritize content that matches your learning style",
+        "visual": "Visual",
+        "visualDescription": "Diagrams, charts, and visual aids",
+        "visualDetails": "I learn best with visual representations and diagrams",
+        "reading": "Reading/Writing",
+        "readingDescription": "Text-based learning and notes",
+        "readingDetails": "I prefer reading materials and taking detailed notes",
+        "practice": "Hands-on",
+        "practiceDescription": "Interactive exercises and practice",
+        "practiceDetails": "I learn by doing and practicing with real examples",
+        "mixed": "Mixed",
+        "mixedDescription": "Combination of different approaches",
+        "mixedDetails": "I like variety and different learning approaches"
+      },
+      "summary": {
+        "title": "Your Learning Preferences",
+        "noPreferences": "No preferences selected yet"
+      }
+    },
+    "preview": {
+      "title": "Your Personalized Learning Path",
+      "subtitle": "Based on your profile and preferences, here's your recommended learning journey",
+      "pathSummary": {
+        "hours": "hours",
+        "modules": "modules",
+        "beginnerFriendly": "Beginner Friendly",
+        "intermediateLevel": "Intermediate Level",
+        "advancedTopics": "Advanced Topics",
+        "mixedLevels": "Mixed Levels",
+        "whatYouLearn": "What you'll learn:",
+        "moreModules": "more modules"
+      },
+      "interactiveDemo": {
+        "title": "Your Learning Path",
+        "subtitle": "Click on modules to explore",
+        "selected": "Selected",
+        "clickToExplore": "Click any node to see how concepts connect",
+        "recommendedStart": "Recommended Start",
+        "available": "Available"
+      },
+      "startingPoints": {
+        "title": "Recommended Starting Points",
+        "subtitle": "Based on your preferences, we suggest starting with these modules",
+        "estimatedTime": "Estimated time",
+        "minutes": "minutes",
+        "recommended": "Recommended"
+      },
+      "actions": {
+        "exploreMore": "Explore More Options",
+        "startLearning": "Start This Learning Path",
+        "pathAccepted": "Path Accepted ✓",
+        "celebration": "🎉 Great choice! Your learning path is ready to begin."
+      },
+      "errors": {
+        "title": "Unable to Generate Path",
+        "description": "We encountered an issue creating your learning path. Please try again.",
+        "tryAgain": "Try Again"
+      }
+    },
+    "completion": {
+      "title": "Congratulations!",
+      "subtitle": "Your personalized learning journey is ready to begin",
+      "description": "You've successfully completed the onboarding process",
+      "summary": {
+        "title": "Your Learning Setup",
+        "university": "University",
+        "degree": "Degree",
+        "timeCommitment": "Time Commitment",
+        "difficultyLevel": "Difficulty Level",
+        "learningStyle": "Learning Style",
+        "learningPath": "Learning Path"
+      },
+      "nextSteps": {
+        "title": "What would you like to do next?",
+        "subtitle": "Choose how you'd like to begin your learning experience",
+        "startLearning": {
+          "title": "Start Learning",
+          "description": "Jump right into your personalized learning path and begin with the recommended modules"
+        },
+        "explore": {
+          "title": "Explore Platform",
+          "description": "Take a tour of all available features and discover what Lumina has to offer"
+        }
+      },
+      "helpResources": {
+        "title": "Need Help Getting Started?",
+        "gettingStarted": {
+          "title": "Getting Started Guide",
+          "description": "Learn how to navigate and use all features",
+          "action": "View Guide"
+        },
+        "videoTutorials": {
+          "title": "Video Tutorials",
+          "description": "Watch step-by-step video explanations",
+          "action": "Watch Videos"
+        },
+        "community": {
+          "title": "Community Support",
+          "description": "Connect with other learners and get help",
+          "action": "Join Community"
+        },
+        "support": {
+          "title": "Contact Support",
+          "description": "Get direct help from our support team",
+          "action": "Contact Us"
+        }
+      },
+      "actions": {
+        "startLearning": "🚀 Great! Redirecting you to your learning path...",
+        "explore": "🔍 Perfect! Let's explore what Lumina has to offer..."
+      }
+    },
+    "navigation": {
+      "next": "Siguiente",
+      "back": "Atrás",
+      "skip": "Omitir",
+      "finish": "Terminar",
+      "loading": "Cargando...",
+      "nextLabel": "Continuar al siguiente paso",
+      "backLabel": "Volver al paso anterior",
+      "skipLabel": "Omitir paso actual",
+      "more": {
+        "label": "Más",
+        "ariaLabel": "Más opciones",
+        "menuAriaLabel": "Menú de opciones adicionales"
+      },
+      "noItems": "No hay elementos de navegación",
+      "bottomNav": {
+        "ariaLabel": "Navegación inferior"
+      }
+    },
+    "errors": {
+      "title": "Something went wrong",
+      "description": "We encountered an issue with this step. You can try again or skip to continue.",
+      "technicalDetails": "Technical Details",
+      "technicalDetailsLabel": "Error details for troubleshooting",
+      "retry": "Try Again",
+      "skip": "Skip Step",
+      "retryDescription": "Attempt to reload this step",
+      "skipDescription": "Continue to the next step"
+    },
+    "accessibility": {
+      "skipToMain": "Skip to main content",
+      "exitOnboarding": "Exit onboarding",
+      "keyboardShortcuts": "Keyboard Shortcuts",
+      "stepProgress": "Step {{current}} of {{total}}: {{stepName}}",
+      "validationError": "Validation error",
+      "success": "Success",
+      "loading": "Loading content",
+      "required": "Required field",
+      "optional": "Optional field"
+    },
+    "stepIndicator": {
+      "label": "Progreso de incorporación",
+      "progress": "Paso {{current}} de {{total}}: {{currentStepTitle}}",
+      "stepCount": "Paso {{current}} de {{total}}",
+      "completed": "Completado: {{step}}",
+      "current": "Actual: {{step}}",
+      "upcoming": "Próximo: {{step}}",
+      "completedCount": "completados",
+      "step": "Paso",
+      "of": "de",
+      "remaining": "restantes"
+    },
+    "step": {
+      "number": "Step {{number}}",
+      "loading": "Loading...",
+      "error": {
+        "title": "Step Error"
+      },
+      "announcement": "Step {{stepNumber}}: {{title}} - {{status}}",
+      "status": {
+        "error": "Error occurred",
+        "loading": "Loading",
+        "ready": "Ready"
+      },
+      "keyboardShortcuts": {
+        "title": "Keyboard Shortcuts",
+        "next": "Ctrl+Right Arrow: Next step",
+        "back": "Ctrl+Left Arrow: Previous step",
+        "skip": "Escape: Skip step"
+      }
+    },
+    "settings": {
+      "title": "Incorporación",
+      "description": "Revisa el flujo de incorporación para actualizar tus preferencias de aprendizaje y objetivos.",
+      "revisit": "Revisar Incorporación"
+    }
+  },
+  "common": {
+    "yes": "Yes",
+    "no": "No",
+    "retry": "Retry",
+    "refresh": "Refresh",
+    "browse": "Browse",
+    "explore": "Explore",
+    "navigate": "Navigate",
+    "contact": "Contact",
+    "support": "Support",
+    "expand": "Expand",
+    "collapse": "Collapse"
+  },
+  "recommendation": {
+    "reasons": {
+      "nextInSequence": "This question follows naturally in your learning sequence based on your completed work.",
+      "prerequisiteNeeded": "You need to master this foundational concept before advancing to more complex topics.",
+      "contextualMatch": "This question is highly relevant to the current module or course you're studying.",
+      "knowledgeGap": "Our analysis shows this area needs strengthening to improve your overall understanding.",
+      "introductory": "This is an excellent starting point given your current knowledge level.",
+      "default": "This question is recommended based on your learning profile and progress."
+    },
+    "explanations": {
+      "confidence": {
+        "high": "We're very confident this is the right next step for you ({{confidence}}% match).",
+        "medium": "This is a good match for your current learning needs ({{confidence}}% match).",
+        "low": "This question might be helpful, though we have limited data to base this on ({{confidence}}% match)."
+      },
+      "context": {
+        "inModule": "Based on your current work in {{moduleName}}",
+        "inCourse": "Continuing your progress in {{courseName}}",
+        "crossModule": "Building connections between {{fromModule}} and {{toModule}}",
+        "general": "Based on your overall learning progress"
+      },
+      "progress": {
+        "sequential": "You've completed {{completed}} of {{total}} questions in this sequence",
+        "prerequisite": "{{prerequisiteCount}} prerequisite(s) need to be completed first",
+        "advanced": "Ready for more challenging material based on your {{successRate}}% success rate"
+      }
+    }
+  },
+  "loadingYourData": "Loading your data...",
+  "loadingMoreQuestions": "Cargando más preguntas...",
+  "noMoreQuestionsToLoad": "No hay más preguntas para cargar",
+  "services": {
+    "knowledgeBase": "Knowledge Base",
+    "authService": "Auth Service",
+    "recommendationService": "Recommendation Service"
+  },
+  "connectionStatus": {
+    "issuesDetected": "Connection Issues Detected",
+    "online": "Online",
+    "checking": "Checking...",
+    "offline": "Offline",
+    "error": "Error",
+    "featuresWarning": "Some features may not work properly until all services are online."
+  },
+  "advancedFilter": {
+    "group": "Grupo {{number}}",
+    "selectField": "Seleccionar campo",
+    "selectOperator": "Seleccionar operador",
+    "addCondition": "Agregar condición",
+    "addGroup": "Agregar grupo",
+    "delete": "Eliminar",
+    "enterValue": "Ingresar valor...",
+    "noValueRequired": "No se requiere valor",
+    "selectValues": "Seleccionar valores...",
+    "search": "Buscar...",
+    "operators": {
+      "equals": "Igual a",
+      "not_equals": "No igual a",
+      "contains": "Contiene",
+      "not_contains": "No contiene",
+      "starts_with": "Comienza con",
+      "ends_with": "Termina con",
+      "greater_than": "Mayor que",
+      "less_than": "Menor que",
+      "greater_than_or_equal": "Mayor o igual que",
+      "less_than_or_equal": "Menor o igual que",
+      "in": "En",
+      "not_in": "No en",
+      "is_empty": "Está vacío",
+      "is_not_empty": "No está vacío",
+      "between": "Entre",
+      "not_between": "No está entre"
+    },
+    "operatorDescriptions": {
+      "equals": "es",
+      "notEquals": "no es",
+      "contains": "contiene",
+      "notContains": "no contiene",
+      "startsWith": "comienza con",
+      "endsWith": "termina con",
+      "greaterThan": "mayor que",
+      "greaterThanOrEqual": "mayor o igual que",
+      "lessThan": "menor que",
+      "lessThanOrEqual": "menor o igual que",
+      "in": "es uno de",
+      "notIn": "no es uno de",
+      "between": "está entre",
+      "notBetween": "no está entre",
+      "isEmpty": "está vacío",
+      "isNotEmpty": "no está vacío"
+    },
+    "booleanValues": {
+      "true": "Sí",
+      "false": "No"
+    },
+    "and": "Y",
+    "or": "O",
+    "conditions": "Condiciones:",
+    "removeCondition": "Remover esta condición",
+    "advancedFilters": "Filtros Avanzados",
+    "clearAll": "Limpiar Todo",
+    "noFiltersApplied": "No hay filtros aplicados. Haz clic en \"Agregar Grupo\" para comenzar a filtrar.",
+    "fixValidationErrors": "Por favor corrige los errores de validación antes de aplicar filtros.",
+    "activeFilters_one": "{{count}} filtro activo",
+    "activeFilters_other": "{{count}} filtros activos",
+    "tryAgain": "Intentar de Nuevo"
+  },
+  "setDegreeDialog": {
+    "title": "Establecer Tu Título",
+    "message": "¿Te gustaría establecer {{degreeName}} como tu título? Esto nos ayudará a personalizar tu experiencia de aprendizaje.",
+    "confirm": "Sí, Establecer como Mi Título",
+    "dismiss": "No, Gracias"
+  },
+  "workInProgress": {
+    "title": "En Desarrollo",
+    "defaultMessage": "Esta función está actualmente en desarrollo y estará disponible pronto. ¡Gracias por su paciencia!",
+    "featureMessage": "La función {{feature}} está actualmente en desarrollo y estará disponible pronto. ¡Gracias por su paciencia!",
+    "understood": "Entendido"
+  },
+  "languageSelection": {
+    "welcome": "Bienvenido a Lumina",
+    "chooseLanguage": "Elige tu idioma preferido para comenzar"
+  },
+  "mobileFilters": {
+    "activeFilters": "Filtros Activos",
+    "removeFilter": "Remover filtro {{filter}}",
+    "expandAll": "Expandir Todo",
+    "collapseAll": "Contraer Todo",
+    "searchPlaceholder": "Buscar...",
+    "noResults": "No se encontraron resultados",
+    "filterQuestions": "Filtrar Preguntas",
+    "clearAll": "Limpiar Todo",
+    "applyFilters": "Aplicar Filtros"
+  },
+  "howItWorks": {
+    "pageTitle": "Cómo Funciona",
+    "title": "Cómo Funciona Lumina",
+    "subtitle": "Tu viaje de aprendizaje personalizado en 4 pasos simples",
+    "step1": {
+      "title": "Crea Tu Perfil",
+      "description": "Regístrate y cuéntanos sobre tus objetivos educativos, tu nivel actual y tus preferencias de aprendizaje para personalizar tu experiencia."
+    },
+    "step2": {
+      "title": "Obtén Tu Hoja de Ruta de Aprendizaje",
+      "description": "Recibe un camino de aprendizaje personalizado adaptado a tus objetivos, con cursos y módulos estructurados diseñados para un progreso óptimo."
+    },
+    "step3": {
+      "title": "Practica con Preguntas Inteligentes",
+      "description": "Prueba tu conocimiento con preguntas generadas por IA que se adaptan a tu nivel de aprendizaje y ayudan a reforzar conceptos clave."
+    },
+    "step4": {
+      "title": "Rastrea Tu Progreso",
+      "description": "Monitorea tu viaje de aprendizaje con análisis detallados, rastrea los módulos completados y celebra tus logros."
+    },
+    "cta": {
+      "title": "¿Listo para Comenzar a Aprender?",
+      "description": "Únete a miles de estudiantes que ya están avanzando su educación con Lumina."
+    }
+  },
+  "featureFlags": {
+    "title": "Banderas de Características",
+    "description": "Estado actual de todas las banderas de características en la aplicación. Estas están controladas por variables de entorno.",
+    "noFlags": "No hay banderas de características configuradas",
+    "devModeOnly": "Solo Modo de Desarrollador",
+    "devModeInfo": "Esta sección solo es visible en modo de desarrollador. Las banderas de características se configuran en archivos .env y controlan qué características están habilitadas.",
+    "enabled": "Habilitado",
+    "disabled": "Deshabilitado",
+    "flagStatus": {
+      "on": "ACTIVADO",
+      "off": "DESACTIVADO"
+    },
+    "flags": {
+      "questions": {
+        "name": "Característica de Preguntas",
+        "description": "Habilita la funcionalidad de preguntas y práctica"
+      },
+      "dataExportImport": {
+        "name": "Exportar/Importar Datos",
+        "description": "Habilita la exportación e importación de datos de usuario"
+      },
+      "customCourses": {
+        "name": "Cursos Personalizados",
+        "description": "Habilita la creación y gestión de cursos de aprendizaje personalizados"
+      },
+      "authentication": {
+        "name": "Autenticación",
+        "description": "Controla la visibilidad de los elementos de interfaz de inicio de sesión, registro y cierre de sesión. Cuando está deshabilitado, la interfaz de autenticación está oculta y las rutas protegidas son accesibles para todos los usuarios."
+      },
+      "onboarding": {
+        "name": "Incorporación",
+        "description": "Controla el flujo de incorporación. Cuando está deshabilitado, los usuarios omiten la incorporación y toda la interfaz relacionada (rutas, sección de configuración, redirecciones automáticas) está oculta."
+      }
+    }
+  },
+  "services": {
+    "knowledgeBase": "Base de Conocimientos",
+    "authService": "Autenticación",
+    "userService": "Perfil de Usuario",
+    "feedbackService": "Retroalimentación",
+    "coursesService": "Cursos"
+  },
+  "errors": {
+    "serviceUnavailable": "Esta función no está disponible temporalmente. Por favor, inténtalo de nuevo más tarde.",
+    "featureUnavailable": "Función Temporalmente No Disponible",
+    "affectedServices": "Servicios afectados",
+    "automaticRetry": "Esta página se actualizará automáticamente cuando el servicio esté disponible.",
+    "featureRequiresService": "Esta función no está disponible actualmente. Servicios afectados: {{services}}"
+  },
+  "rateLimit": {
+    "title": "Límite de Solicitudes Alcanzado",
+    "message": "Demasiadas solicitudes a {{platform}}. Por favor, inténtalo de nuevo en {{time}}.",
+    "messageLong": "Has alcanzado el límite de solicitudes de API para {{platform}}. Esta es una restricción temporal para prevenir abusos.",
+    "tryAgainIn": "Intentar de nuevo en {{time}}",
+    "retryNow": "Reintentar Ahora",
+    "github": "GitHub",
+    "gitlab": "GitLab",
+    "checkingUpdates": "Verificación de actualizaciones pausada debido al límite de solicitudes",
+    "autoRetry": "Se reintentará automáticamente cuando se restablezca el límite",
+    "reduced": "Reduciendo la frecuencia de solicitudes para mantenerse dentro de los límites"
+  },
+  "graphConfig": {
+    "configure": "Configurar Gráfico",
+    "title": "Configuración del Gráfico",
+    "description": "Personaliza la apariencia y el diseño de la visualización del gráfico del curso.",
+    "orientation": {
+      "label": "Orientación del Gráfico",
+      "description": "Dirección del flujo del diseño del gráfico",
+      "ttb": "De Arriba a Abajo",
+      "ltr": "De Izquierda a Derecha",
+      "rtl": "De Derecha a Izquierda",
+      "btt": "De Abajo a Arriba"
+    },
+    "showPrerequisites": {
+      "label": "Mostrar Prerrequisitos",
+      "description": "Mostrar relaciones de prerrequisitos entre bloques"
+    },
+    "nodeDimensions": "Dimensiones del Nodo",
+    "nodeWidth": {
+      "label": "Ancho del Nodo (px)",
+      "description": "Ancho de cada nodo de bloque en píxeles (100-500)"
+    },
+    "nodeHeight": {
+      "label": "Altura del Nodo (px)",
+      "description": "Altura de cada nodo de bloque en píxeles (50-300)"
+    },
+    "spacing": "Espaciado",
+    "horizontalSpacing": {
+      "label": "Espaciado Horizontal (px)",
+      "description": "Espacio entre nodos horizontalmente (20-300)"
+    },
+    "verticalSpacing": {
+      "label": "Espaciado Vertical (px)",
+      "description": "Espacio entre niveles del gráfico verticalmente (20-300)"
+    },
+    "performance": "Rendimiento",
+    "maxNodesPerLevel": {
+      "label": "Máximo de Nodos por Nivel",
+      "description": "Número máximo de nodos a mostrar por nivel del gráfico (1-50)"
+    },
+    "lineStyles": "Estilos de Línea",
+    "prerequisiteLineStyle": {
+      "label": "Estilo de Línea de Prerrequisitos",
+      "description": "Estilo visual para relaciones de prerrequisitos"
+    },
+    "parentLineStyle": {
+      "label": "Estilo de Línea Padre-Hijo",
+      "description": "Estilo visual para relaciones padre-hijo"
+    },
+    "lineStyle": {
+      "straight": "Recto",
+      "dashed": "Discontinuo",
+      "dotted": "Punteado"
+    },
+    "reset": "Restablecer a Valores Predeterminados",
+    "cancel": "Cancelar",
+    "save": "Guardar"
+  }
+}
