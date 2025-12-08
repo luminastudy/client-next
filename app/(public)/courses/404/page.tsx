@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Course Not Found | Lumina',
+  title: 'Course Not Found',
   description: 'The course you are looking for could not be found.',
 }
 
