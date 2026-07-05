@@ -1,19 +1,10 @@
-import { dirname } from 'path'
-import { fileURLToPath } from 'url'
-import { FlatCompat } from '@eslint/eslintrc'
-
-const __filename = fileURLToPath(import.meta.url)
-const __dirname = dirname(__filename)
-
-const compat = new FlatCompat({
-  baseDirectory: __dirname,
-})
+import config from 'eslint-config-agent/recommended-incremental'
 
 const eslintConfig = [
   {
-    ignores: ['.next/**', 'out/**', 'node_modules/**', '*.config.js', 'next-env.d.ts'],
+    ignores: ['.next/**', 'out/**', 'node_modules/**', '*.config.js', 'next-env.d.ts', '.storybook/**'],
   },
-  ...compat.extends('next/core-web-vitals', 'next/typescript'),
+  ...config,
   {
     rules: {
       // Allow unused variables prefixed with underscore
